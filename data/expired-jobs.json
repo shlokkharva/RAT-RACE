@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T11:57:02.489Z",
+  "updatedAt": "2026-11-29T21:13:39.029Z",
   "expired": [
     {
       "id": "1a12d91f2a8b1bbf",
@@ -42,6 +42,13 @@
       "company": "Peroptyx",
       "reason": "Deadline passed",
       "markedAt": "2026-11-27T11:57:02.489Z"
+    },
+    {
+      "id": "44a0c8db3ef62c35",
+      "title": "UI/UX Designer Internship",
+      "company": "Unicraft Tech",
+      "reason": "Deadline passed",
+      "markedAt": "2026-11-29T21:13:39.029Z"
     }
   ]
 }
