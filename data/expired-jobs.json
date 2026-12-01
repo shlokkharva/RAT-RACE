@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:13:39.029Z",
+  "updatedAt": "2026-12-01T05:39:06.704Z",
   "expired": [
     {
       "id": "1a12d91f2a8b1bbf",
@@ -49,6 +49,13 @@
       "company": "Unicraft Tech",
       "reason": "Deadline passed",
       "markedAt": "2026-11-29T21:13:39.029Z"
+    },
+    {
+      "id": "831f1733fe3af4e1",
+      "title": "Junior Data Analyst Internship",
+      "company": "Maa Software Solutions",
+      "reason": "Deadline passed",
+      "markedAt": "2026-12-01T05:39:06.704Z"
     }
   ]
 }

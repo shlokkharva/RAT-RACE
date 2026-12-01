@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-11-30T13:16:22.341Z",
-    "totalJobs": 21,
+    "lastUpdated": "2026-12-01T05:39:04.957Z",
+    "totalJobs": 20,
     "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 14
+        "rawCount": 13
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -26,7 +26,7 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 4
+        "rawCount": 6
       },
       "Jobicy": {
         "enabled": true,
@@ -53,42 +53,6 @@
     }
   },
   "jobs": [
-    {
-      "id": "663a400735febb56",
-      "title": "Software / Full-Stack / React / UI-UX Internship Programme (6 Months On-Site)",
-      "company": "Atyantik Technologies",
-      "location": "Vadodara, Gujarat",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "ui-ux",
-        "fullstack"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Atyantik Technologies Careers",
-      "applyUrl": "https://atyantik.com/careers/",
-      "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
-      "postedDate": "2026-11-30",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T21:15:46.209Z",
-      "employerWebsite": "https://atyantik.com/careers/",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Atyantik%20Technologies",
-        "websiteUrl": "https://atyantik.com/careers/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-30T13:16:22.341Z",
-      "lastVerifiedAt": "2026-11-30T13:16:22.404Z"
-    },
     {
       "id": "23475f1a3ed99649",
       "title": "Junior Linux Kernel Engineer - Ubuntu",
@@ -120,8 +84,44 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-11-30T13:16:22.341Z",
-      "lastVerifiedAt": "2026-11-30T13:16:22.497Z"
+      "lastSeenAt": "2026-12-01T05:39:04.957Z",
+      "lastVerifiedAt": "2026-12-01T05:39:05.002Z"
+    },
+    {
+      "id": "663a400735febb56",
+      "title": "Software / Full-Stack / React / UI-UX Internship Programme (6 Months On-Site)",
+      "company": "Atyantik Technologies",
+      "location": "Vadodara, Gujarat",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "ui-ux",
+        "fullstack"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Atyantik Technologies Careers",
+      "applyUrl": "https://atyantik.com/careers/",
+      "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
+      "postedDate": "2026-12-01",
+      "deadlineAt": null,
+      "discoveredAt": "2026-11-18T21:15:46.209Z",
+      "employerWebsite": "https://atyantik.com/careers/",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Atyantik%20Technologies",
+        "websiteUrl": "https://atyantik.com/careers/",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-01T05:39:04.957Z",
+      "lastVerifiedAt": "2026-12-01T05:39:05.045Z"
     },
     {
       "id": "58804d6e1d3c8a1c",
@@ -155,7 +155,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-11-30T13:16:22.497Z"
+      "lastVerifiedAt": "2026-12-01T05:39:05.045Z"
     },
     {
       "id": "897c0c041d963fb1",
@@ -191,7 +191,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-26T22:12:43.106Z",
-      "lastVerifiedAt": "2026-11-30T13:16:23.427Z"
+      "lastVerifiedAt": "2026-12-01T05:39:06.043Z"
     },
     {
       "id": "f67953a1a52af1a6",
@@ -225,7 +225,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-11-30T13:16:23.427Z"
+      "lastVerifiedAt": "2026-12-01T05:39:06.043Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -246,7 +246,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "4-month Full-Stack Web Development Internship Programme at Trevita Infotech, Vadodara.",
-      "postedDate": "2026-11-30",
+      "postedDate": "2026-12-01",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -260,8 +260,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-11-30T13:16:22.341Z",
-      "lastVerifiedAt": "2026-11-30T13:16:23.467Z"
+      "lastSeenAt": "2026-12-01T05:39:04.957Z",
+      "lastVerifiedAt": "2026-12-01T05:39:06.074Z"
     },
     {
       "id": "31e63f2accaf7609",
@@ -298,7 +298,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-11-30T13:16:23.561Z"
+      "lastVerifiedAt": "2026-12-01T05:39:06.170Z"
     },
     {
       "id": "5eed40f6043f4a79",
@@ -318,7 +318,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
-      "postedDate": "2026-11-30",
+      "postedDate": "2026-12-01",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -332,8 +332,43 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-11-30T13:16:22.341Z",
-      "lastVerifiedAt": "2026-11-30T13:16:23.614Z"
+      "lastSeenAt": "2026-12-01T05:39:04.957Z",
+      "lastVerifiedAt": "2026-12-01T05:39:06.213Z"
+    },
+    {
+      "id": "255a07a515996072",
+      "title": "Software Development Internship Program",
+      "company": "Trevita Infotech",
+      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "fullstack"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Trevita Infotech Careers",
+      "applyUrl": "https://www.trevitainfotech.com/career",
+      "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
+      "postedDate": "2026-12-01",
+      "deadlineAt": null,
+      "discoveredAt": "2026-11-18T10:45:09.445Z",
+      "employerWebsite": "https://www.trevitainfotech.com/career",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
+        "websiteUrl": "https://www.trevitainfotech.com/career",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-01T05:39:04.957Z",
+      "lastVerifiedAt": "2026-12-01T05:39:06.255Z"
     },
     {
       "id": "101e3d6972b3d94d",
@@ -370,42 +405,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-11-30T13:16:23.668Z"
-    },
-    {
-      "id": "255a07a515996072",
-      "title": "Software Development Internship Program",
-      "company": "Trevita Infotech",
-      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "fullstack"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Trevita Infotech Careers",
-      "applyUrl": "https://www.trevitainfotech.com/career",
-      "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
-      "postedDate": "2026-11-30",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:45:09.445Z",
-      "employerWebsite": "https://www.trevitainfotech.com/career",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
-        "websiteUrl": "https://www.trevitainfotech.com/career",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-30T13:16:22.341Z",
-      "lastVerifiedAt": "2026-11-30T13:16:23.704Z"
+      "lastVerifiedAt": "2026-12-01T05:39:06.704Z"
     },
     {
       "id": "580b5c4605a690de",
@@ -439,41 +439,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-11-30T13:16:23.704Z"
-    },
-    {
-      "id": "831f1733fe3af4e1",
-      "title": "Junior Data Analyst Internship",
-      "company": "Maa Software Solutions",
-      "location": "Remote (Hyderabad)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
-      "categories": [
-        "data-analyst"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship",
-      "fresherScore": 95,
-      "salary": "₹15,000 - ₹15,000 /month",
-      "source": "Unstop",
-      "applyUrl": "https://unstop.com/internships/junior-data-analyst-maa-software-solutions-1815484",
-      "snippet": "",
-      "postedDate": "2026-11-17",
-      "deadlineAt": "2026-12-01T00:00:00+05:30",
-      "discoveredAt": "2026-11-18T10:23:58.587Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "website",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Maa%20Software%20Solutions",
-        "websiteUrl": "https://maasoftwaresolutions.in/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-11-30T13:16:23.704Z"
+      "lastVerifiedAt": "2026-12-01T05:39:06.704Z"
     },
     {
       "id": "abc8672310cac38c",
@@ -507,7 +473,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-11-30T13:16:23.704Z"
+      "lastVerifiedAt": "2026-12-01T05:39:06.704Z"
     },
     {
       "id": "62ecefdb09511b33",
@@ -541,7 +507,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-11-30T13:16:23.704Z"
+      "lastVerifiedAt": "2026-12-01T05:39:06.704Z"
     },
     {
       "id": "ee3ea5807e83e12e",
@@ -575,7 +541,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-11-30T13:16:23.704Z"
+      "lastVerifiedAt": "2026-12-01T05:39:06.704Z"
     },
     {
       "id": "a9c68649d3dde160",
@@ -609,7 +575,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-11-30T13:16:23.704Z"
+      "lastVerifiedAt": "2026-12-01T05:39:06.704Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -631,7 +597,7 @@
       "source": "Helios Solutions Careers",
       "applyUrl": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
       "snippet": "Direct IT Internship application portal at Helios Solutions, Vadodara for recent graduates and students.",
-      "postedDate": "2026-11-30",
+      "postedDate": "2026-12-01",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
@@ -645,8 +611,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-11-30T13:16:22.341Z",
-      "lastVerifiedAt": "2026-11-30T13:16:24.074Z"
+      "lastSeenAt": "2026-12-01T05:39:04.957Z",
+      "lastVerifiedAt": "2026-12-01T05:39:06.737Z"
     },
     {
       "id": "79f88bd1bfddf47f",
@@ -680,7 +646,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T09:58:58.866Z",
-      "lastVerifiedAt": "2026-11-30T13:16:24.074Z"
+      "lastVerifiedAt": "2026-12-01T05:39:06.737Z"
     },
     {
       "id": "65e5b46f88fd88f4",
@@ -714,7 +680,7 @@
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
       "deadlineAt": null,
-      "lastVerifiedAt": "2026-11-30T13:16:24.074Z"
+      "lastVerifiedAt": "2026-12-01T05:39:06.737Z"
     },
     {
       "id": "1e4bec3584d5ccdb",
@@ -748,7 +714,7 @@
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
       "deadlineAt": null,
-      "lastVerifiedAt": "2026-11-30T13:16:24.074Z"
+      "lastVerifiedAt": "2026-12-01T05:39:06.737Z"
     },
     {
       "id": "234616ebcc563687",
@@ -771,7 +737,7 @@
       "source": "Zignuts Technolab Careers",
       "applyUrl": "https://www.zignuts.com/career",
       "snippet": "Live Internship Opportunity listed on Zignuts Technolab careers page for freshers and students.",
-      "postedDate": "2026-11-30",
+      "postedDate": "2026-12-01",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:11:49.108Z",
       "glassdoor": {
@@ -784,8 +750,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-11-30T13:16:22.341Z",
-      "lastVerifiedAt": "2026-11-30T13:16:24.508Z",
+      "lastSeenAt": "2026-12-01T05:39:04.957Z",
+      "lastVerifiedAt": "2026-12-01T05:39:07.975Z",
       "employerWebsite": "https://www.zignuts.com/career"
     }
   ]
