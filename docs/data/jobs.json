@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-01T05:39:04.957Z",
-    "totalJobs": 20,
-    "newInLastRun": 0,
+    "lastUpdated": "2026-12-02T04:13:33.827Z",
+    "totalJobs": 21,
+    "newInLastRun": 1,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 13
+        "rawCount": 11
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -26,17 +26,17 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 6
+        "rawCount": 3
       },
       "Jobicy": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 26
+        "rawCount": 18
       },
       "Remotive (Remote)": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 21
+        "rawCount": 24
       },
       "Adzuna": {
         "enabled": false,
@@ -53,6 +53,40 @@
     }
   },
   "jobs": [
+    {
+      "id": "8b026cd661f712de",
+      "title": "Web Engineer - JS, TS, Flutter",
+      "company": "Canonical",
+      "location": "Remote (Anywhere)",
+      "isVadodara": false,
+      "isRemote": true,
+      "workMode": "Remote",
+      "categories": [
+        "data-analyst"
+      ],
+      "jobType": "Full-Time Fresher",
+      "experience": "Entry-Level, Junior",
+      "fresherScore": 85,
+      "salary": "",
+      "source": "Jobicy",
+      "applyUrl": "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
+      "snippet": "Canonical is a leading provider of open-source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering ",
+      "postedDate": "2026-12-01",
+      "deadlineAt": null,
+      "discoveredAt": "2026-12-02T04:13:33.827Z",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Canonical",
+        "websiteUrl": null,
+        "hasPhysicalAddress": false,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-02T04:13:33.827Z",
+      "lastVerifiedAt": "2026-12-02T04:13:33.887Z"
+    },
     {
       "id": "23475f1a3ed99649",
       "title": "Junior Linux Kernel Engineer - Ubuntu",
@@ -84,8 +118,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-01T05:39:04.957Z",
-      "lastVerifiedAt": "2026-12-01T05:39:05.002Z"
+      "lastSeenAt": "2026-12-02T04:13:33.827Z",
+      "lastVerifiedAt": "2026-12-02T04:13:33.896Z"
     },
     {
       "id": "663a400735febb56",
@@ -106,7 +140,7 @@
       "source": "Atyantik Technologies Careers",
       "applyUrl": "https://atyantik.com/careers/",
       "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
-      "postedDate": "2026-12-01",
+      "postedDate": "2026-12-02",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T21:15:46.209Z",
       "employerWebsite": "https://atyantik.com/careers/",
@@ -120,8 +154,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-01T05:39:04.957Z",
-      "lastVerifiedAt": "2026-12-01T05:39:05.045Z"
+      "lastSeenAt": "2026-12-02T04:13:33.827Z",
+      "lastVerifiedAt": "2026-12-02T04:13:33.948Z"
     },
     {
       "id": "58804d6e1d3c8a1c",
@@ -155,7 +189,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-01T05:39:05.045Z"
+      "lastVerifiedAt": "2026-12-02T04:13:33.948Z"
     },
     {
       "id": "897c0c041d963fb1",
@@ -191,7 +225,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-26T22:12:43.106Z",
-      "lastVerifiedAt": "2026-12-01T05:39:06.043Z"
+      "lastVerifiedAt": "2026-12-02T04:13:34.936Z"
     },
     {
       "id": "f67953a1a52af1a6",
@@ -225,7 +259,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-01T05:39:06.043Z"
+      "lastVerifiedAt": "2026-12-02T04:13:34.936Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -246,7 +280,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "4-month Full-Stack Web Development Internship Programme at Trevita Infotech, Vadodara.",
-      "postedDate": "2026-12-01",
+      "postedDate": "2026-12-02",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -260,8 +294,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-01T05:39:04.957Z",
-      "lastVerifiedAt": "2026-12-01T05:39:06.074Z"
+      "lastSeenAt": "2026-12-02T04:13:33.827Z",
+      "lastVerifiedAt": "2026-12-02T04:13:34.958Z"
     },
     {
       "id": "31e63f2accaf7609",
@@ -298,7 +332,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-01T05:39:06.170Z"
+      "lastVerifiedAt": "2026-12-02T04:13:35.033Z"
     },
     {
       "id": "5eed40f6043f4a79",
@@ -318,7 +352,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
-      "postedDate": "2026-12-01",
+      "postedDate": "2026-12-02",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -332,8 +366,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-01T05:39:04.957Z",
-      "lastVerifiedAt": "2026-12-01T05:39:06.213Z"
+      "lastSeenAt": "2026-12-02T04:13:33.827Z",
+      "lastVerifiedAt": "2026-12-02T04:13:35.055Z"
     },
     {
       "id": "255a07a515996072",
@@ -353,7 +387,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
-      "postedDate": "2026-12-01",
+      "postedDate": "2026-12-02",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -367,8 +401,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-01T05:39:04.957Z",
-      "lastVerifiedAt": "2026-12-01T05:39:06.255Z"
+      "lastSeenAt": "2026-12-02T04:13:33.827Z",
+      "lastVerifiedAt": "2026-12-02T04:13:35.077Z"
     },
     {
       "id": "101e3d6972b3d94d",
@@ -405,7 +439,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-01T05:39:06.704Z"
+      "lastVerifiedAt": "2026-12-02T04:13:35.256Z"
     },
     {
       "id": "580b5c4605a690de",
@@ -439,7 +473,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-01T05:39:06.704Z"
+      "lastVerifiedAt": "2026-12-02T04:13:35.256Z"
     },
     {
       "id": "abc8672310cac38c",
@@ -473,7 +507,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-01T05:39:06.704Z"
+      "lastVerifiedAt": "2026-12-02T04:13:35.256Z"
     },
     {
       "id": "62ecefdb09511b33",
@@ -507,7 +541,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-01T05:39:06.704Z"
+      "lastVerifiedAt": "2026-12-02T04:13:35.256Z"
     },
     {
       "id": "ee3ea5807e83e12e",
@@ -541,7 +575,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-01T05:39:06.704Z"
+      "lastVerifiedAt": "2026-12-02T04:13:35.256Z"
     },
     {
       "id": "a9c68649d3dde160",
@@ -575,7 +609,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-01T05:39:06.704Z"
+      "lastVerifiedAt": "2026-12-02T04:13:35.256Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -597,7 +631,7 @@
       "source": "Helios Solutions Careers",
       "applyUrl": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
       "snippet": "Direct IT Internship application portal at Helios Solutions, Vadodara for recent graduates and students.",
-      "postedDate": "2026-12-01",
+      "postedDate": "2026-12-02",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
@@ -611,8 +645,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-01T05:39:04.957Z",
-      "lastVerifiedAt": "2026-12-01T05:39:06.737Z"
+      "lastSeenAt": "2026-12-02T04:13:33.827Z",
+      "lastVerifiedAt": "2026-12-02T04:13:35.441Z"
     },
     {
       "id": "79f88bd1bfddf47f",
@@ -646,7 +680,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-11-18T09:58:58.866Z",
-      "lastVerifiedAt": "2026-12-01T05:39:06.737Z"
+      "lastVerifiedAt": "2026-12-02T04:13:35.441Z"
     },
     {
       "id": "65e5b46f88fd88f4",
@@ -680,7 +714,7 @@
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
       "deadlineAt": null,
-      "lastVerifiedAt": "2026-12-01T05:39:06.737Z"
+      "lastVerifiedAt": "2026-12-02T04:13:35.441Z"
     },
     {
       "id": "1e4bec3584d5ccdb",
@@ -714,7 +748,7 @@
       },
       "lastSeenAt": "2026-11-18T11:00:03.353Z",
       "deadlineAt": null,
-      "lastVerifiedAt": "2026-12-01T05:39:06.737Z"
+      "lastVerifiedAt": "2026-12-02T04:13:35.441Z"
     },
     {
       "id": "234616ebcc563687",
@@ -737,7 +771,7 @@
       "source": "Zignuts Technolab Careers",
       "applyUrl": "https://www.zignuts.com/career",
       "snippet": "Live Internship Opportunity listed on Zignuts Technolab careers page for freshers and students.",
-      "postedDate": "2026-12-01",
+      "postedDate": "2026-12-02",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:11:49.108Z",
       "glassdoor": {
@@ -750,8 +784,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-01T05:39:04.957Z",
-      "lastVerifiedAt": "2026-12-01T05:39:07.975Z",
+      "lastSeenAt": "2026-12-02T04:13:33.827Z",
+      "lastVerifiedAt": "2026-12-02T04:13:35.890Z",
       "employerWebsite": "https://www.zignuts.com/career"
     }
   ]
