@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-02T04:13:33.827Z",
-    "totalJobs": 21,
-    "newInLastRun": 1,
+    "lastUpdated": "2026-12-03T04:46:34.377Z",
+    "totalJobs": 8,
+    "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 11
+        "rawCount": 13
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -26,12 +26,12 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 3
+        "rawCount": 1
       },
       "Jobicy": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 18
+        "rawCount": 8
       },
       "Remotive (Remote)": {
         "enabled": true,
@@ -84,8 +84,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-02T04:13:33.827Z",
-      "lastVerifiedAt": "2026-12-02T04:13:33.887Z"
+      "lastSeenAt": "2026-12-03T04:46:34.377Z",
+      "lastVerifiedAt": "2026-12-03T04:46:34.425Z"
     },
     {
       "id": "23475f1a3ed99649",
@@ -119,147 +119,42 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-02T04:13:33.827Z",
-      "lastVerifiedAt": "2026-12-02T04:13:33.896Z"
+      "lastVerifiedAt": "2026-12-03T04:46:34.441Z"
     },
     {
-      "id": "663a400735febb56",
-      "title": "Software / Full-Stack / React / UI-UX Internship Programme (6 Months On-Site)",
-      "company": "Atyantik Technologies",
-      "location": "Vadodara, Gujarat",
+      "id": "255a07a515996072",
+      "title": "Software Development Internship Program",
+      "company": "Trevita Infotech",
+      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
       "isVadodara": true,
       "isRemote": false,
       "workMode": "Vadodara",
       "categories": [
-        "ui-ux",
         "fullstack"
       ],
       "jobType": "Internship",
       "experience": "Internship (Fresher)",
       "fresherScore": 90,
       "salary": "",
-      "source": "Atyantik Technologies Careers",
-      "applyUrl": "https://atyantik.com/careers/",
-      "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
-      "postedDate": "2026-12-02",
+      "source": "Trevita Infotech Careers",
+      "applyUrl": "https://www.trevitainfotech.com/career",
+      "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
+      "postedDate": "2026-12-03",
       "deadlineAt": null,
-      "discoveredAt": "2026-11-18T21:15:46.209Z",
-      "employerWebsite": "https://atyantik.com/careers/",
+      "discoveredAt": "2026-11-18T10:45:09.445Z",
+      "employerWebsite": "https://www.trevitainfotech.com/career",
       "glassdoor": {
         "verified": true,
         "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Atyantik%20Technologies",
-        "websiteUrl": "https://atyantik.com/careers/",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
+        "websiteUrl": "https://www.trevitainfotech.com/career",
         "hasPhysicalAddress": true,
         "rating": null,
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-02T04:13:33.827Z",
-      "lastVerifiedAt": "2026-12-02T04:13:33.948Z"
-    },
-    {
-      "id": "58804d6e1d3c8a1c",
-      "title": "UX/UI Design - Internship (WFH)",
-      "company": "DeepThought CultureTech Ventures Private Limited",
-      "location": "Remote (Anywhere)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
-      "categories": [
-        "ui-ux"
-      ],
-      "jobType": "Internship",
-      "experience": "Full–time and Internship",
-      "fresherScore": 83,
-      "salary": "",
-      "source": "Internshala",
-      "applyUrl": "https://internshala.com/internship/detail/work-from-home-ux-ui-design-internship-at-deepthought-culturetech-ventures-private-limited1794905021",
-      "snippet": "About the internship: As a UX/UI Design Intern at DeepThought CultureTech Ventures Private Limited, you'll work on practical design tasks with guidance from the team. You'll help turn requirements into clear, usable interfaces while building hands-on experienc",
-      "postedDate": "2026-11-17",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T11:00:03.353Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "website",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=DeepThought%20CultureTech%20Ventures%20Private%20Limited",
-        "websiteUrl": "https://www.deepthought.education/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-02T04:13:33.948Z"
-    },
-    {
-      "id": "897c0c041d963fb1",
-      "title": "Free AICTE-Approved Full-Stack / Frontend / UI-UX Student Internship",
-      "company": "MaMo Technolabs",
-      "location": "Vadodara, Gujarat",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "ui-ux",
-        "fullstack"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Student / Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "MaMo Technolabs Careers",
-      "applyUrl": "https://mamotechnolabs.com/internship/",
-      "snippet": "Free AICTE-approved student IT internship program on real projects under mentorship at MaMo Technolabs, Vadodara.",
-      "postedDate": "2026-11-26",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T21:15:46.209Z",
-      "employerWebsite": "https://mamotechnolabs.com/internship/",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "website",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=MaMo%20Technolabs",
-        "websiteUrl": "https://mamotechnolabs.com/internship/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-26T22:12:43.106Z",
-      "lastVerifiedAt": "2026-12-02T04:13:34.936Z"
-    },
-    {
-      "id": "f67953a1a52af1a6",
-      "title": "UI/UX Design - Internship (WFH & Part Time)",
-      "company": "ReliaBuilds",
-      "location": "Remote (Anywhere)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
-      "categories": [
-        "ui-ux"
-      ],
-      "jobType": "Internship",
-      "experience": "Part-time and Internship",
-      "fresherScore": 83,
-      "salary": "",
-      "source": "Internshala",
-      "applyUrl": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-reliabuilds1793179639",
-      "snippet": "About the internship: ReliaBuilds is a digital product studio that designs and builds modern websites, web applications, and digital products for startups and businesses. We care about thoughtful design, strong visual identity, usability, and high-quality exec",
-      "postedDate": "2026-10-28",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:50:59.353Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "website",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=ReliaBuilds",
-        "websiteUrl": "https://www.reliabuilds.com/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-02T04:13:34.936Z"
+      "lastSeenAt": "2026-12-03T04:46:34.377Z",
+      "lastVerifiedAt": "2026-12-03T04:46:34.458Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -280,7 +175,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "4-month Full-Stack Web Development Internship Programme at Trevita Infotech, Vadodara.",
-      "postedDate": "2026-12-02",
+      "postedDate": "2026-12-03",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -294,45 +189,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-02T04:13:33.827Z",
-      "lastVerifiedAt": "2026-12-02T04:13:34.958Z"
-    },
-    {
-      "id": "31e63f2accaf7609",
-      "title": "Software / Full-Stack / React / UI-UX Internship Programme",
-      "company": "Atyantik Technologies",
-      "location": "Vadodara, Gujarat",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "ui-ux",
-        "mern",
-        "fullstack"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Atyantik Technologies Careers",
-      "applyUrl": "https://atyantik.com/careers/",
-      "snippet": "Structured Internship Programme at Atyantik Technologies, Vadodara covering Full-Stack, React, MERN, Backend & UI/UX.",
-      "postedDate": "2026-11-18",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:45:09.445Z",
-      "employerWebsite": "https://atyantik.com/careers/",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Atyantik%20Technologies",
-        "websiteUrl": "https://atyantik.com/careers/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-02T04:13:35.033Z"
+      "lastSeenAt": "2026-12-03T04:46:34.377Z",
+      "lastVerifiedAt": "2026-12-03T04:46:34.476Z"
     },
     {
       "id": "5eed40f6043f4a79",
@@ -352,7 +210,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
-      "postedDate": "2026-12-02",
+      "postedDate": "2026-12-03",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -366,250 +224,44 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-02T04:13:33.827Z",
-      "lastVerifiedAt": "2026-12-02T04:13:35.055Z"
+      "lastSeenAt": "2026-12-03T04:46:34.377Z",
+      "lastVerifiedAt": "2026-12-03T04:46:34.494Z"
     },
     {
-      "id": "255a07a515996072",
-      "title": "Software Development Internship Program",
-      "company": "Trevita Infotech",
-      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "fullstack"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Trevita Infotech Careers",
-      "applyUrl": "https://www.trevitainfotech.com/career",
-      "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
-      "postedDate": "2026-12-02",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:45:09.445Z",
-      "employerWebsite": "https://www.trevitainfotech.com/career",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
-        "websiteUrl": "https://www.trevitainfotech.com/career",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-02T04:13:33.827Z",
-      "lastVerifiedAt": "2026-12-02T04:13:35.077Z"
-    },
-    {
-      "id": "101e3d6972b3d94d",
-      "title": "AICTE-Approved Full-Stack / Frontend / UI-UX Student Internship (3–6 Months)",
-      "company": "MaMo Technolabs",
+      "id": "663a400735febb56",
+      "title": "Software / Full-Stack / React / UI-UX Internship Programme (6 Months On-Site)",
+      "company": "Atyantik Technologies",
       "location": "Vadodara, Gujarat",
       "isVadodara": true,
       "isRemote": false,
       "workMode": "Vadodara",
       "categories": [
         "ui-ux",
-        "mern",
         "fullstack"
       ],
       "jobType": "Internship",
-      "experience": "Internship (Student / Fresher)",
+      "experience": "Internship (Fresher)",
       "fresherScore": 90,
       "salary": "",
-      "source": "MaMo Technolabs Careers",
-      "applyUrl": "https://mamotechnolabs.com/internship/",
-      "snippet": "Structured 3–6 month student IT internship program in Full-Stack, MERN, UI/UX & Frontend at MaMo Technolabs, Vadodara.",
-      "postedDate": "2026-11-18",
+      "source": "Atyantik Technologies Careers",
+      "applyUrl": "https://atyantik.com/careers/",
+      "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
+      "postedDate": "2026-12-03",
       "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:50:59.353Z",
-      "employerWebsite": "https://mamotechnolabs.com/internship/",
+      "discoveredAt": "2026-11-18T21:15:46.209Z",
+      "employerWebsite": "https://atyantik.com/careers/",
       "glassdoor": {
         "verified": true,
-        "verifiedVia": "website",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=MaMo%20Technolabs",
-        "websiteUrl": "https://mamotechnolabs.com/internship/",
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Atyantik%20Technologies",
+        "websiteUrl": "https://atyantik.com/careers/",
         "hasPhysicalAddress": true,
         "rating": null,
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-02T04:13:35.256Z"
-    },
-    {
-      "id": "580b5c4605a690de",
-      "title": "UX/UI Design",
-      "company": "DeepThought CultureTech Ventures Private Limited",
-      "location": "Remote (Work From Home)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
-      "categories": [
-        "ui-ux"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship",
-      "fresherScore": 70,
-      "salary": "₹ 5,000 - 8,000 /month",
-      "source": "Internshala",
-      "applyUrl": "https://internshala.com/internship/detail/work-from-home-ux-ui-design-internship-at-deepthought-culturetech-ventures-private-limited1794905021",
-      "snippet": "",
-      "postedDate": "2026-11-18",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:45:09.445Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "website",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=DeepThought%20CultureTech%20Ventures%20Private%20Limited",
-        "websiteUrl": "https://www.deepthought.education/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-02T04:13:35.256Z"
-    },
-    {
-      "id": "abc8672310cac38c",
-      "title": "Data Analytics",
-      "company": "Codeatrix",
-      "location": "Remote (Work From Home)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
-      "categories": [
-        "data-analyst"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship",
-      "fresherScore": 70,
-      "salary": "₹ 20,000 - 27,000 /month",
-      "source": "Internshala",
-      "applyUrl": "https://internshala.com/internship/detail/work-from-home-data-analytics-internship-at-codeatrix1794991249",
-      "snippet": "",
-      "postedDate": "2026-11-18",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:23:58.587Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "website",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Codeatrix",
-        "websiteUrl": "https://codeatrix.com/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-02T04:13:35.256Z"
-    },
-    {
-      "id": "62ecefdb09511b33",
-      "title": "UI/UX Design",
-      "company": "Unicraft Tech",
-      "location": "Remote (Work From Home)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
-      "categories": [
-        "ui-ux"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship",
-      "fresherScore": 70,
-      "salary": "₹ 10,000 - 15,000 /month",
-      "source": "Internshala",
-      "applyUrl": "https://internshala.com/internship/detail/work-from-home-ui-ux-design-internship-at-unicraft-tech1794991599",
-      "snippet": "",
-      "postedDate": "2026-11-18",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:23:58.587Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "website",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Unicraft%20Tech",
-        "websiteUrl": "https://unicrafttech.in/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-02T04:13:35.256Z"
-    },
-    {
-      "id": "ee3ea5807e83e12e",
-      "title": "Data Analytics",
-      "company": "EvoNexis",
-      "location": "Remote (Work From Home)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
-      "categories": [
-        "data-analyst"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship",
-      "fresherScore": 70,
-      "salary": "₹ 17,000 - 29,000 /month",
-      "source": "Internshala",
-      "applyUrl": "https://internshala.com/internship/detail/work-from-home-data-analytics-internship-at-evonexis1794977839",
-      "snippet": "",
-      "postedDate": "2026-11-18",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:23:58.587Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "website",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=EvoNexis",
-        "websiteUrl": "https://evonexis.com/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-02T04:13:35.256Z"
-    },
-    {
-      "id": "a9c68649d3dde160",
-      "title": "Python Development",
-      "company": "EvoNexis",
-      "location": "Remote (Work From Home)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
-      "categories": [
-        "python"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship",
-      "fresherScore": 70,
-      "salary": "₹ 12,000 - 24,000 /month",
-      "source": "Internshala",
-      "applyUrl": "https://internshala.com/internship/detail/work-from-home-python-development-internship-at-evonexis1794977803",
-      "snippet": "",
-      "postedDate": "2026-11-18",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:23:58.587Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "website",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=EvoNexis",
-        "websiteUrl": "https://evonexis.com/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "lastVerifiedAt": "2026-12-02T04:13:35.256Z"
+      "lastSeenAt": "2026-12-03T04:46:34.377Z",
+      "lastVerifiedAt": "2026-12-03T04:46:34.499Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -631,7 +283,7 @@
       "source": "Helios Solutions Careers",
       "applyUrl": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
       "snippet": "Direct IT Internship application portal at Helios Solutions, Vadodara for recent graduates and students.",
-      "postedDate": "2026-12-02",
+      "postedDate": "2026-12-03",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
@@ -645,110 +297,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-02T04:13:33.827Z",
-      "lastVerifiedAt": "2026-12-02T04:13:35.441Z"
-    },
-    {
-      "id": "79f88bd1bfddf47f",
-      "title": "Junior Software Developer",
-      "company": "Evoke HR Solutions Pvt. Ltd.",
-      "location": "Vadodara, Gujarat",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "fullstack",
-        "python"
-      ],
-      "jobType": "Full-Time Fresher",
-      "experience": "Full–time",
-      "fresherScore": 91,
-      "salary": "",
-      "source": "Shine",
-      "applyUrl": "https://www.shine.com/jobs/junior-software-developer/evoke-hr-solutions-pvt-ltd/20008769",
-      "snippet": "We are looking for a motivated Junior Software Developer to join our development team. The candidate will assist in designing, developing, testing, and maintaining software applications. The ideal candidate should have a basic understanding of programming conc",
-      "postedDate": "2026-11-05",
-      "discoveredAt": "2026-11-18T09:58:58.866Z",
-      "glassdoor": {
-        "verified": false,
-        "verifiedVia": null,
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Evoke%20HR%20Solutions%20Pvt.%20Ltd.",
-        "websiteUrl": null,
-        "hasPhysicalAddress": false,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-18T09:58:58.866Z",
-      "lastVerifiedAt": "2026-12-02T04:13:35.441Z"
-    },
-    {
-      "id": "65e5b46f88fd88f4",
-      "title": "AI & Business Analytics Intern",
-      "company": "Hitchha Solutions Private Limited",
-      "location": "Jamnagar, Rajkot, Surat, Vadodara, Ahmedabad, Bhavnagar (Hybrid)",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara (Hybrid)",
-      "categories": [
-        "data-analyst"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship",
-      "fresherScore": 90,
-      "salary": "₹ 8,000 - 10,000 /month",
-      "source": "Internshala",
-      "applyUrl": "https://internshala.com/internship/detail/ai-business-analytics-intern-internship-in-multiple-locations-at-hitchha-solutions-private-limited1794986665",
-      "snippet": "",
-      "postedDate": "2026-11-18",
-      "discoveredAt": "2026-11-18T09:58:58.866Z",
-      "glassdoor": {
-        "verified": false,
-        "verifiedVia": null,
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Hitchha%20Solutions%20Private%20Limited",
-        "websiteUrl": null,
-        "hasPhysicalAddress": false,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "deadlineAt": null,
-      "lastVerifiedAt": "2026-12-02T04:13:35.441Z"
-    },
-    {
-      "id": "1e4bec3584d5ccdb",
-      "title": "Full Stack Development",
-      "company": "Samtone Industries Private Limited",
-      "location": "Waghodia",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "fullstack"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship",
-      "fresherScore": 70,
-      "salary": "₹ 3,000 - 5,000 /month",
-      "source": "Internshala",
-      "applyUrl": "https://internshala.com/internship/detail/full-stack-development-internship-in-waghodia-at-samtone-industries-private-limited1792940349",
-      "snippet": "",
-      "postedDate": "2026-11-18",
-      "discoveredAt": "2026-11-18T09:58:58.866Z",
-      "glassdoor": {
-        "verified": false,
-        "verifiedVia": null,
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Samtone%20Industries%20Private%20Limited",
-        "websiteUrl": null,
-        "hasPhysicalAddress": false,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-11-18T11:00:03.353Z",
-      "deadlineAt": null,
-      "lastVerifiedAt": "2026-12-02T04:13:35.441Z"
+      "lastSeenAt": "2026-12-03T04:46:34.377Z",
+      "lastVerifiedAt": "2026-12-03T04:46:34.863Z"
     },
     {
       "id": "234616ebcc563687",
@@ -771,7 +321,7 @@
       "source": "Zignuts Technolab Careers",
       "applyUrl": "https://www.zignuts.com/career",
       "snippet": "Live Internship Opportunity listed on Zignuts Technolab careers page for freshers and students.",
-      "postedDate": "2026-12-02",
+      "postedDate": "2026-12-03",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:11:49.108Z",
       "glassdoor": {
@@ -784,8 +334,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-02T04:13:33.827Z",
-      "lastVerifiedAt": "2026-12-02T04:13:35.890Z",
+      "lastSeenAt": "2026-12-03T04:46:34.377Z",
+      "lastVerifiedAt": "2026-12-03T04:46:35.158Z",
       "employerWebsite": "https://www.zignuts.com/career"
     }
   ]
