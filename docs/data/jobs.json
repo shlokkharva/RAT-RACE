@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-03T04:46:34.377Z",
+    "lastUpdated": "2026-12-04T05:49:52.069Z",
     "totalJobs": 8,
     "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 13
+        "rawCount": 11
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -26,7 +26,7 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 1
+        "rawCount": 0
       },
       "Jobicy": {
         "enabled": true,
@@ -36,7 +36,7 @@
       "Remotive (Remote)": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 24
+        "rawCount": 21
       },
       "Adzuna": {
         "enabled": false,
@@ -53,40 +53,6 @@
     }
   },
   "jobs": [
-    {
-      "id": "8b026cd661f712de",
-      "title": "Web Engineer - JS, TS, Flutter",
-      "company": "Canonical",
-      "location": "Remote (Anywhere)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
-      "categories": [
-        "data-analyst"
-      ],
-      "jobType": "Full-Time Fresher",
-      "experience": "Entry-Level, Junior",
-      "fresherScore": 85,
-      "salary": "",
-      "source": "Jobicy",
-      "applyUrl": "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
-      "snippet": "Canonical is a leading provider of open-source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering ",
-      "postedDate": "2026-12-01",
-      "deadlineAt": null,
-      "discoveredAt": "2026-12-02T04:13:33.827Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Canonical",
-        "websiteUrl": null,
-        "hasPhysicalAddress": false,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-03T04:46:34.377Z",
-      "lastVerifiedAt": "2026-12-03T04:46:34.425Z"
-    },
     {
       "id": "23475f1a3ed99649",
       "title": "Junior Linux Kernel Engineer - Ubuntu",
@@ -119,113 +85,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-02T04:13:33.827Z",
-      "lastVerifiedAt": "2026-12-03T04:46:34.441Z"
-    },
-    {
-      "id": "255a07a515996072",
-      "title": "Software Development Internship Program",
-      "company": "Trevita Infotech",
-      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "fullstack"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Trevita Infotech Careers",
-      "applyUrl": "https://www.trevitainfotech.com/career",
-      "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
-      "postedDate": "2026-12-03",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:45:09.445Z",
-      "employerWebsite": "https://www.trevitainfotech.com/career",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
-        "websiteUrl": "https://www.trevitainfotech.com/career",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-03T04:46:34.377Z",
-      "lastVerifiedAt": "2026-12-03T04:46:34.458Z"
-    },
-    {
-      "id": "1fbfe13b79035525",
-      "title": "Web Development Internship Programme",
-      "company": "Trevita Infotech",
-      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "mern",
-        "fullstack"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Trevita Infotech Careers",
-      "applyUrl": "https://www.trevitainfotech.com/career",
-      "snippet": "4-month Full-Stack Web Development Internship Programme at Trevita Infotech, Vadodara.",
-      "postedDate": "2026-12-03",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:45:09.445Z",
-      "employerWebsite": "https://www.trevitainfotech.com/career",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
-        "websiteUrl": "https://www.trevitainfotech.com/career",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-03T04:46:34.377Z",
-      "lastVerifiedAt": "2026-12-03T04:46:34.476Z"
-    },
-    {
-      "id": "5eed40f6043f4a79",
-      "title": "UI/UX & Graphic Design Internship Programme",
-      "company": "Trevita Infotech",
-      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "ui-ux"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Trevita Infotech Careers",
-      "applyUrl": "https://www.trevitainfotech.com/career",
-      "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
-      "postedDate": "2026-12-03",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:45:09.445Z",
-      "employerWebsite": "https://www.trevitainfotech.com/career",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
-        "websiteUrl": "https://www.trevitainfotech.com/career",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-03T04:46:34.377Z",
-      "lastVerifiedAt": "2026-12-03T04:46:34.494Z"
+      "lastVerifiedAt": "2026-12-04T05:49:52.322Z"
     },
     {
       "id": "663a400735febb56",
@@ -246,7 +106,7 @@
       "source": "Atyantik Technologies Careers",
       "applyUrl": "https://atyantik.com/careers/",
       "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
-      "postedDate": "2026-12-03",
+      "postedDate": "2026-12-04",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T21:15:46.209Z",
       "employerWebsite": "https://atyantik.com/careers/",
@@ -260,8 +120,148 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-03T04:46:34.377Z",
-      "lastVerifiedAt": "2026-12-03T04:46:34.499Z"
+      "lastSeenAt": "2026-12-04T05:49:52.069Z",
+      "lastVerifiedAt": "2026-12-04T05:49:52.434Z"
+    },
+    {
+      "id": "255a07a515996072",
+      "title": "Software Development Internship Program",
+      "company": "Trevita Infotech",
+      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "fullstack"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Trevita Infotech Careers",
+      "applyUrl": "https://www.trevitainfotech.com/career",
+      "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
+      "postedDate": "2026-12-04",
+      "deadlineAt": null,
+      "discoveredAt": "2026-11-18T10:45:09.445Z",
+      "employerWebsite": "https://www.trevitainfotech.com/career",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
+        "websiteUrl": "https://www.trevitainfotech.com/career",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-04T05:49:52.069Z",
+      "lastVerifiedAt": "2026-12-04T05:49:52.438Z"
+    },
+    {
+      "id": "1fbfe13b79035525",
+      "title": "Web Development Internship Programme",
+      "company": "Trevita Infotech",
+      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "mern",
+        "fullstack"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Trevita Infotech Careers",
+      "applyUrl": "https://www.trevitainfotech.com/career",
+      "snippet": "4-month Full-Stack Web Development Internship Programme at Trevita Infotech, Vadodara.",
+      "postedDate": "2026-12-04",
+      "deadlineAt": null,
+      "discoveredAt": "2026-11-18T10:45:09.445Z",
+      "employerWebsite": "https://www.trevitainfotech.com/career",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
+        "websiteUrl": "https://www.trevitainfotech.com/career",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-04T05:49:52.069Z",
+      "lastVerifiedAt": "2026-12-04T05:49:52.441Z"
+    },
+    {
+      "id": "5eed40f6043f4a79",
+      "title": "UI/UX & Graphic Design Internship Programme",
+      "company": "Trevita Infotech",
+      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "ui-ux"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Trevita Infotech Careers",
+      "applyUrl": "https://www.trevitainfotech.com/career",
+      "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
+      "postedDate": "2026-12-04",
+      "deadlineAt": null,
+      "discoveredAt": "2026-11-18T10:45:09.445Z",
+      "employerWebsite": "https://www.trevitainfotech.com/career",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
+        "websiteUrl": "https://www.trevitainfotech.com/career",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-04T05:49:52.069Z",
+      "lastVerifiedAt": "2026-12-04T05:49:52.444Z"
+    },
+    {
+      "id": "8b026cd661f712de",
+      "title": "Web Engineer - JS, TS, Flutter",
+      "company": "Canonical",
+      "location": "Remote (Anywhere)",
+      "isVadodara": false,
+      "isRemote": true,
+      "workMode": "Remote",
+      "categories": [
+        "data-analyst"
+      ],
+      "jobType": "Full-Time Fresher",
+      "experience": "Entry-Level, Junior",
+      "fresherScore": 85,
+      "salary": "",
+      "source": "Jobicy",
+      "applyUrl": "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
+      "snippet": "Canonical is a leading provider of open-source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering ",
+      "postedDate": "2026-12-01",
+      "deadlineAt": null,
+      "discoveredAt": "2026-12-02T04:13:33.827Z",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Canonical",
+        "websiteUrl": null,
+        "hasPhysicalAddress": false,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-04T05:49:52.069Z",
+      "lastVerifiedAt": "2026-12-04T05:49:52.607Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -283,7 +283,7 @@
       "source": "Helios Solutions Careers",
       "applyUrl": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
       "snippet": "Direct IT Internship application portal at Helios Solutions, Vadodara for recent graduates and students.",
-      "postedDate": "2026-12-03",
+      "postedDate": "2026-12-04",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
@@ -297,8 +297,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-03T04:46:34.377Z",
-      "lastVerifiedAt": "2026-12-03T04:46:34.863Z"
+      "lastSeenAt": "2026-12-04T05:49:52.069Z",
+      "lastVerifiedAt": "2026-12-04T05:49:52.987Z"
     },
     {
       "id": "234616ebcc563687",
@@ -321,7 +321,7 @@
       "source": "Zignuts Technolab Careers",
       "applyUrl": "https://www.zignuts.com/career",
       "snippet": "Live Internship Opportunity listed on Zignuts Technolab careers page for freshers and students.",
-      "postedDate": "2026-12-03",
+      "postedDate": "2026-12-04",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:11:49.108Z",
       "glassdoor": {
@@ -334,8 +334,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-03T04:46:34.377Z",
-      "lastVerifiedAt": "2026-12-03T04:46:35.158Z",
+      "lastSeenAt": "2026-12-04T05:49:52.069Z",
+      "lastVerifiedAt": "2026-12-04T05:49:53.332Z",
       "employerWebsite": "https://www.zignuts.com/career"
     }
   ]
