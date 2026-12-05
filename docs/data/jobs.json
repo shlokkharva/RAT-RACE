@@ -8,7 +8,7 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-05T11:41:42.085Z",
+    "lastUpdated": "2026-12-05T21:13:17.821Z",
     "totalJobs": 8,
     "newInLastRun": 0,
     "sourcesStatus": {
@@ -26,12 +26,12 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 0
+        "rawCount": 1
       },
       "Jobicy": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 65
+        "rawCount": 60
       },
       "Remotive (Remote)": {
         "enabled": true,
@@ -54,8 +54,8 @@
   },
   "jobs": [
     {
-      "id": "8b026cd661f712de",
-      "title": "Web Engineer - JS, TS, Flutter",
+      "id": "23475f1a3ed99649",
+      "title": "Junior Linux Kernel Engineer - Ubuntu",
       "company": "Canonical",
       "location": "Remote (Anywhere)",
       "isVadodara": false,
@@ -66,14 +66,14 @@
       ],
       "jobType": "Full-Time Fresher",
       "experience": "Entry-Level, Junior",
-      "fresherScore": 85,
+      "fresherScore": 90,
       "salary": "",
       "source": "Jobicy",
-      "applyUrl": "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
-      "snippet": "Canonical is a leading provider of open-source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering ",
-      "postedDate": "2026-12-01",
+      "applyUrl": "https://jobicy.com/jobs/149520-junior-linux-kernel-engineer-ubuntu",
+      "snippet": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering ",
+      "postedDate": "2026-11-26",
       "deadlineAt": null,
-      "discoveredAt": "2026-12-02T04:13:33.827Z",
+      "discoveredAt": "2026-11-26T12:07:59.511Z",
       "glassdoor": {
         "verified": true,
         "verifiedVia": "glassdoor",
@@ -84,8 +84,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-05T11:41:42.085Z",
-      "lastVerifiedAt": "2026-12-05T11:41:42.263Z"
+      "lastSeenAt": "2026-12-02T04:13:33.827Z",
+      "lastVerifiedAt": "2026-12-05T21:13:18.099Z"
     },
     {
       "id": "663a400735febb56",
@@ -120,8 +120,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-05T11:41:42.085Z",
-      "lastVerifiedAt": "2026-12-05T11:41:42.346Z"
+      "lastSeenAt": "2026-12-05T21:13:17.821Z",
+      "lastVerifiedAt": "2026-12-05T21:13:18.141Z"
     },
     {
       "id": "255a07a515996072",
@@ -155,8 +155,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-05T11:41:42.085Z",
-      "lastVerifiedAt": "2026-12-05T11:41:42.383Z"
+      "lastSeenAt": "2026-12-05T21:13:17.821Z",
+      "lastVerifiedAt": "2026-12-05T21:13:18.165Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -191,8 +191,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-05T11:41:42.085Z",
-      "lastVerifiedAt": "2026-12-05T11:41:42.422Z"
+      "lastSeenAt": "2026-12-05T21:13:17.821Z",
+      "lastVerifiedAt": "2026-12-05T21:13:18.188Z"
     },
     {
       "id": "5eed40f6043f4a79",
@@ -226,12 +226,12 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-05T11:41:42.085Z",
-      "lastVerifiedAt": "2026-12-05T11:41:42.459Z"
+      "lastSeenAt": "2026-12-05T21:13:17.821Z",
+      "lastVerifiedAt": "2026-12-05T21:13:18.212Z"
     },
     {
-      "id": "23475f1a3ed99649",
-      "title": "Junior Linux Kernel Engineer - Ubuntu",
+      "id": "8b026cd661f712de",
+      "title": "Web Engineer - JS, TS, Flutter",
       "company": "Canonical",
       "location": "Remote (Anywhere)",
       "isVadodara": false,
@@ -242,14 +242,14 @@
       ],
       "jobType": "Full-Time Fresher",
       "experience": "Entry-Level, Junior",
-      "fresherScore": 90,
+      "fresherScore": 85,
       "salary": "",
       "source": "Jobicy",
-      "applyUrl": "https://jobicy.com/jobs/149520-junior-linux-kernel-engineer-ubuntu",
-      "snippet": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering ",
-      "postedDate": "2026-11-26",
+      "applyUrl": "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
+      "snippet": "Canonical is a leading provider of open-source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering ",
+      "postedDate": "2026-12-01",
       "deadlineAt": null,
-      "discoveredAt": "2026-11-26T12:07:59.511Z",
+      "discoveredAt": "2026-12-02T04:13:33.827Z",
       "glassdoor": {
         "verified": true,
         "verifiedVia": "glassdoor",
@@ -260,8 +260,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-02T04:13:33.827Z",
-      "lastVerifiedAt": "2026-12-05T11:41:42.553Z"
+      "lastSeenAt": "2026-12-05T21:13:17.821Z",
+      "lastVerifiedAt": "2026-12-05T21:13:18.517Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -297,8 +297,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-05T11:41:42.085Z",
-      "lastVerifiedAt": "2026-12-05T11:41:42.894Z"
+      "lastSeenAt": "2026-12-05T21:13:17.821Z",
+      "lastVerifiedAt": "2026-12-05T21:13:18.659Z"
     },
     {
       "id": "234616ebcc563687",
@@ -334,8 +334,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-05T11:41:42.085Z",
-      "lastVerifiedAt": "2026-12-05T11:41:43.296Z",
+      "lastSeenAt": "2026-12-05T21:13:17.821Z",
+      "lastVerifiedAt": "2026-12-05T21:13:19.229Z",
       "employerWebsite": "https://www.zignuts.com/career"
     }
   ]
