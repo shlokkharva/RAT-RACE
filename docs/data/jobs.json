@@ -8,7 +8,7 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-04T15:46:17.540Z",
+    "lastUpdated": "2026-12-05T11:41:42.085Z",
     "totalJobs": 8,
     "newInLastRun": 0,
     "sourcesStatus": {
@@ -26,17 +26,17 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 1
+        "rawCount": 0
       },
       "Jobicy": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 62
+        "rawCount": 65
       },
       "Remotive (Remote)": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 24
+        "rawCount": 21
       },
       "Adzuna": {
         "enabled": false,
@@ -84,8 +84,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-04T15:46:17.540Z",
-      "lastVerifiedAt": "2026-12-04T15:46:17.582Z"
+      "lastSeenAt": "2026-12-05T11:41:42.085Z",
+      "lastVerifiedAt": "2026-12-05T11:41:42.263Z"
     },
     {
       "id": "663a400735febb56",
@@ -106,7 +106,7 @@
       "source": "Atyantik Technologies Careers",
       "applyUrl": "https://atyantik.com/careers/",
       "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
-      "postedDate": "2026-12-04",
+      "postedDate": "2026-12-05",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T21:15:46.209Z",
       "employerWebsite": "https://atyantik.com/careers/",
@@ -120,8 +120,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-04T15:46:17.540Z",
-      "lastVerifiedAt": "2026-12-04T15:46:17.737Z"
+      "lastSeenAt": "2026-12-05T11:41:42.085Z",
+      "lastVerifiedAt": "2026-12-05T11:41:42.346Z"
     },
     {
       "id": "255a07a515996072",
@@ -141,7 +141,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
-      "postedDate": "2026-12-04",
+      "postedDate": "2026-12-05",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -155,8 +155,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-04T15:46:17.540Z",
-      "lastVerifiedAt": "2026-12-04T15:46:17.760Z"
+      "lastSeenAt": "2026-12-05T11:41:42.085Z",
+      "lastVerifiedAt": "2026-12-05T11:41:42.383Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -177,7 +177,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "4-month Full-Stack Web Development Internship Programme at Trevita Infotech, Vadodara.",
-      "postedDate": "2026-12-04",
+      "postedDate": "2026-12-05",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -191,8 +191,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-04T15:46:17.540Z",
-      "lastVerifiedAt": "2026-12-04T15:46:17.784Z"
+      "lastSeenAt": "2026-12-05T11:41:42.085Z",
+      "lastVerifiedAt": "2026-12-05T11:41:42.422Z"
     },
     {
       "id": "5eed40f6043f4a79",
@@ -212,7 +212,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
-      "postedDate": "2026-12-04",
+      "postedDate": "2026-12-05",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -226,8 +226,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-04T15:46:17.540Z",
-      "lastVerifiedAt": "2026-12-04T15:46:17.809Z"
+      "lastSeenAt": "2026-12-05T11:41:42.085Z",
+      "lastVerifiedAt": "2026-12-05T11:41:42.459Z"
     },
     {
       "id": "23475f1a3ed99649",
@@ -261,7 +261,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-02T04:13:33.827Z",
-      "lastVerifiedAt": "2026-12-04T15:46:17.816Z"
+      "lastVerifiedAt": "2026-12-05T11:41:42.553Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -283,7 +283,7 @@
       "source": "Helios Solutions Careers",
       "applyUrl": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
       "snippet": "Direct IT Internship application portal at Helios Solutions, Vadodara for recent graduates and students.",
-      "postedDate": "2026-12-04",
+      "postedDate": "2026-12-05",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
@@ -297,8 +297,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-04T15:46:17.540Z",
-      "lastVerifiedAt": "2026-12-04T15:46:18.423Z"
+      "lastSeenAt": "2026-12-05T11:41:42.085Z",
+      "lastVerifiedAt": "2026-12-05T11:41:42.894Z"
     },
     {
       "id": "234616ebcc563687",
@@ -321,7 +321,7 @@
       "source": "Zignuts Technolab Careers",
       "applyUrl": "https://www.zignuts.com/career",
       "snippet": "Live Internship Opportunity listed on Zignuts Technolab careers page for freshers and students.",
-      "postedDate": "2026-12-04",
+      "postedDate": "2026-12-05",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:11:49.108Z",
       "glassdoor": {
@@ -334,8 +334,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-04T15:46:17.540Z",
-      "lastVerifiedAt": "2026-12-04T15:46:18.626Z",
+      "lastSeenAt": "2026-12-05T11:41:42.085Z",
+      "lastVerifiedAt": "2026-12-05T11:41:43.296Z",
       "employerWebsite": "https://www.zignuts.com/career"
     }
   ]
