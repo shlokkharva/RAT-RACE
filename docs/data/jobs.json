@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-06T11:38:48.701Z",
+    "lastUpdated": "2026-12-06T21:10:16.449Z",
     "totalJobs": 8,
     "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 15
+        "rawCount": 12
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -26,12 +26,12 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 0
+        "rawCount": 1
       },
       "Jobicy": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 47
+        "rawCount": 46
       },
       "Remotive (Remote)": {
         "enabled": true,
@@ -53,6 +53,40 @@
     }
   },
   "jobs": [
+    {
+      "id": "8b026cd661f712de",
+      "title": "Web Engineer - JS, TS, Flutter",
+      "company": "Canonical",
+      "location": "Remote (Anywhere)",
+      "isVadodara": false,
+      "isRemote": true,
+      "workMode": "Remote",
+      "categories": [
+        "data-analyst"
+      ],
+      "jobType": "Full-Time Fresher",
+      "experience": "Entry-Level, Junior",
+      "fresherScore": 85,
+      "salary": "",
+      "source": "Jobicy",
+      "applyUrl": "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
+      "snippet": "Canonical is a leading provider of open-source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering ",
+      "postedDate": "2026-12-01",
+      "deadlineAt": null,
+      "discoveredAt": "2026-12-02T04:13:33.827Z",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Canonical",
+        "websiteUrl": null,
+        "hasPhysicalAddress": false,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-06T21:10:16.449Z",
+      "lastVerifiedAt": "2026-12-06T21:10:16.627Z"
+    },
     {
       "id": "23475f1a3ed99649",
       "title": "Junior Linux Kernel Engineer - Ubuntu",
@@ -85,7 +119,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-02T04:13:33.827Z",
-      "lastVerifiedAt": "2026-12-06T11:38:48.741Z"
+      "lastVerifiedAt": "2026-12-06T21:10:16.661Z"
     },
     {
       "id": "663a400735febb56",
@@ -120,8 +154,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-06T11:38:48.701Z",
-      "lastVerifiedAt": "2026-12-06T11:38:48.792Z"
+      "lastSeenAt": "2026-12-06T21:10:16.449Z",
+      "lastVerifiedAt": "2026-12-06T21:10:16.706Z"
     },
     {
       "id": "255a07a515996072",
@@ -155,42 +189,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-06T11:38:48.701Z",
-      "lastVerifiedAt": "2026-12-06T11:38:48.818Z"
-    },
-    {
-      "id": "8b026cd661f712de",
-      "title": "Web Engineer - JS, TS, Flutter",
-      "company": "Canonical",
-      "location": "Remote (Anywhere)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
-      "categories": [
-        "data-analyst"
-      ],
-      "jobType": "Full-Time Fresher",
-      "experience": "Entry-Level, Junior",
-      "fresherScore": 85,
-      "salary": "",
-      "source": "Jobicy",
-      "applyUrl": "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
-      "snippet": "Canonical is a leading provider of open-source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering ",
-      "postedDate": "2026-12-01",
-      "deadlineAt": null,
-      "discoveredAt": "2026-12-02T04:13:33.827Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Canonical",
-        "websiteUrl": null,
-        "hasPhysicalAddress": false,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-06T11:38:48.701Z",
-      "lastVerifiedAt": "2026-12-06T11:38:48.844Z"
+      "lastSeenAt": "2026-12-06T21:10:16.449Z",
+      "lastVerifiedAt": "2026-12-06T21:10:16.707Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -225,8 +225,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-06T11:38:48.701Z",
-      "lastVerifiedAt": "2026-12-06T11:38:48.847Z"
+      "lastSeenAt": "2026-12-06T21:10:16.449Z",
+      "lastVerifiedAt": "2026-12-06T21:10:16.750Z"
     },
     {
       "id": "5eed40f6043f4a79",
@@ -260,8 +260,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-06T11:38:48.701Z",
-      "lastVerifiedAt": "2026-12-06T11:38:48.910Z"
+      "lastSeenAt": "2026-12-06T21:10:16.449Z",
+      "lastVerifiedAt": "2026-12-06T21:10:16.825Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -297,8 +297,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-06T11:38:48.701Z",
-      "lastVerifiedAt": "2026-12-06T11:38:49.207Z"
+      "lastSeenAt": "2026-12-06T21:10:16.449Z",
+      "lastVerifiedAt": "2026-12-06T21:10:17.241Z"
     },
     {
       "id": "234616ebcc563687",
@@ -334,8 +334,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-06T11:38:48.701Z",
-      "lastVerifiedAt": "2026-12-06T11:38:49.537Z",
+      "lastSeenAt": "2026-12-06T21:10:16.449Z",
+      "lastVerifiedAt": "2026-12-06T21:10:17.639Z",
       "employerWebsite": "https://www.zignuts.com/career"
     }
   ]
