@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T12:05:20.080Z",
+  "updatedAt": "2026-12-07T12:58:20.679Z",
   "companies": {
     "codeatrix": {
       "company": "Codeatrix",
@@ -250,6 +250,16 @@
       "reviewsUrl": "https://www.glassdoor.co.in/Search/results.htm?keyword=KraftPixel%20Digital%20Solutions%20Private%20Limited",
       "websiteCheckedAt": "2026-11-23T12:05:20.080Z",
       "fetchedAt": "2026-11-23T12:05:20.080Z"
+    },
+    "thinkbridge": {
+      "company": "thinkbridge",
+      "verified": true,
+      "verifiedVia": "website",
+      "websiteUrl": "https://www.thinkbridge.com/",
+      "hasPhysicalAddress": true,
+      "reviewsUrl": "https://www.glassdoor.co.in/Search/results.htm?keyword=thinkbridge",
+      "websiteCheckedAt": "2026-12-07T12:58:20.679Z",
+      "fetchedAt": "2026-12-07T12:58:20.679Z"
     }
   }
 }
