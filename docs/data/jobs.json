@@ -8,7 +8,7 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-08T02:54:50.876Z",
+    "lastUpdated": "2026-12-08T14:07:29.123Z",
     "totalJobs": 9,
     "newInLastRun": 0,
     "sourcesStatus": {
@@ -26,17 +26,17 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 2
+        "rawCount": 7
       },
       "Jobicy": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 46
+        "rawCount": 43
       },
       "Remotive (Remote)": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 21
+        "rawCount": 24
       },
       "Adzuna": {
         "enabled": false,
@@ -85,7 +85,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-07T12:58:20.680Z",
-      "lastVerifiedAt": "2026-12-08T02:54:50.893Z"
+      "lastVerifiedAt": "2026-12-08T14:07:29.138Z"
     },
     {
       "id": "8b026cd661f712de",
@@ -119,41 +119,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-08T02:54:50.876Z",
-      "lastVerifiedAt": "2026-12-08T02:54:51.056Z"
-    },
-    {
-      "id": "23475f1a3ed99649",
-      "title": "Junior Linux Kernel Engineer - Ubuntu",
-      "company": "Canonical",
-      "location": "Remote (Anywhere)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
-      "categories": [
-        "data-analyst"
-      ],
-      "jobType": "Full-Time Fresher",
-      "experience": "Entry-Level, Junior",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Jobicy",
-      "applyUrl": "https://jobicy.com/jobs/149520-junior-linux-kernel-engineer-ubuntu",
-      "snippet": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering ",
-      "postedDate": "2026-11-26",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-26T12:07:59.511Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Canonical",
-        "websiteUrl": null,
-        "hasPhysicalAddress": false,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-02T04:13:33.827Z",
-      "lastVerifiedAt": "2026-12-08T02:54:51.134Z"
+      "lastVerifiedAt": "2026-12-08T14:07:29.213Z"
     },
     {
       "id": "663a400735febb56",
@@ -188,8 +154,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-08T02:54:50.876Z",
-      "lastVerifiedAt": "2026-12-08T02:54:51.138Z"
+      "lastSeenAt": "2026-12-08T14:07:29.123Z",
+      "lastVerifiedAt": "2026-12-08T14:07:29.300Z"
     },
     {
       "id": "255a07a515996072",
@@ -223,43 +189,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-08T02:54:50.876Z",
-      "lastVerifiedAt": "2026-12-08T02:54:51.199Z"
-    },
-    {
-      "id": "5eed40f6043f4a79",
-      "title": "UI/UX & Graphic Design Internship Programme",
-      "company": "Trevita Infotech",
-      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "ui-ux"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Trevita Infotech Careers",
-      "applyUrl": "https://www.trevitainfotech.com/career",
-      "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
-      "postedDate": "2026-12-08",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:45:09.445Z",
-      "employerWebsite": "https://www.trevitainfotech.com/career",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
-        "websiteUrl": "https://www.trevitainfotech.com/career",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-08T02:54:50.876Z",
-      "lastVerifiedAt": "2026-12-08T02:54:51.265Z"
+      "lastSeenAt": "2026-12-08T14:07:29.123Z",
+      "lastVerifiedAt": "2026-12-08T14:07:29.335Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -294,8 +225,77 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-08T02:54:50.876Z",
-      "lastVerifiedAt": "2026-12-08T02:54:51.531Z"
+      "lastSeenAt": "2026-12-08T14:07:29.123Z",
+      "lastVerifiedAt": "2026-12-08T14:07:29.364Z"
+    },
+    {
+      "id": "5eed40f6043f4a79",
+      "title": "UI/UX & Graphic Design Internship Programme",
+      "company": "Trevita Infotech",
+      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "ui-ux"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Trevita Infotech Careers",
+      "applyUrl": "https://www.trevitainfotech.com/career",
+      "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
+      "postedDate": "2026-12-08",
+      "deadlineAt": null,
+      "discoveredAt": "2026-11-18T10:45:09.445Z",
+      "employerWebsite": "https://www.trevitainfotech.com/career",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
+        "websiteUrl": "https://www.trevitainfotech.com/career",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-08T14:07:29.123Z",
+      "lastVerifiedAt": "2026-12-08T14:07:29.393Z"
+    },
+    {
+      "id": "23475f1a3ed99649",
+      "title": "Junior Linux Kernel Engineer - Ubuntu",
+      "company": "Canonical",
+      "location": "Remote (Anywhere)",
+      "isVadodara": false,
+      "isRemote": true,
+      "workMode": "Remote",
+      "categories": [
+        "data-analyst"
+      ],
+      "jobType": "Full-Time Fresher",
+      "experience": "Entry-Level, Junior",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Jobicy",
+      "applyUrl": "https://jobicy.com/jobs/149520-junior-linux-kernel-engineer-ubuntu",
+      "snippet": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering ",
+      "postedDate": "2026-11-26",
+      "deadlineAt": null,
+      "discoveredAt": "2026-11-26T12:07:59.511Z",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Canonical",
+        "websiteUrl": null,
+        "hasPhysicalAddress": false,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-02T04:13:33.827Z",
+      "lastVerifiedAt": "2026-12-08T14:07:29.452Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -331,8 +331,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-08T02:54:50.876Z",
-      "lastVerifiedAt": "2026-12-08T02:54:51.767Z"
+      "lastSeenAt": "2026-12-08T14:07:29.123Z",
+      "lastVerifiedAt": "2026-12-08T14:07:29.762Z"
     },
     {
       "id": "234616ebcc563687",
@@ -368,8 +368,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-08T02:54:50.876Z",
-      "lastVerifiedAt": "2026-12-08T02:54:52.302Z",
+      "lastSeenAt": "2026-12-08T14:07:29.123Z",
+      "lastVerifiedAt": "2026-12-08T14:07:30.223Z",
       "employerWebsite": "https://www.zignuts.com/career"
     }
   ]
