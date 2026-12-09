@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:58:20.679Z",
+  "updatedAt": "2026-12-09T16:16:48.670Z",
   "companies": {
     "codeatrix": {
       "company": "Codeatrix",
@@ -260,6 +260,16 @@
       "reviewsUrl": "https://www.glassdoor.co.in/Search/results.htm?keyword=thinkbridge",
       "websiteCheckedAt": "2026-12-07T12:58:20.679Z",
       "fetchedAt": "2026-12-07T12:58:20.679Z"
+    },
+    "amar bank": {
+      "company": "Amar Bank",
+      "verified": false,
+      "verifiedVia": null,
+      "websiteUrl": null,
+      "hasPhysicalAddress": false,
+      "reviewsUrl": "https://www.glassdoor.co.in/Search/results.htm?keyword=Amar%20Bank",
+      "websiteCheckedAt": "2026-12-09T16:16:48.669Z",
+      "fetchedAt": "2026-12-09T16:16:48.670Z"
     }
   }
 }
