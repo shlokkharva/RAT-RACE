@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-15T22:51:48.165Z",
-    "totalJobs": 8,
+    "lastUpdated": "2026-12-16T14:07:36.026Z",
+    "totalJobs": 7,
     "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 17
+        "rawCount": 10
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -26,12 +26,12 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 0
+        "rawCount": 4
       },
       "Jobicy": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 16
+        "rawCount": 21
       },
       "Remotive (Remote)": {
         "enabled": true,
@@ -86,7 +86,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-15T22:51:48.165Z",
-      "lastVerifiedAt": "2026-12-15T22:51:48.201Z"
+      "lastVerifiedAt": "2026-12-16T14:07:36.530Z"
     },
     {
       "id": "5eed40f6043f4a79",
@@ -121,7 +121,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-15T22:51:48.165Z",
-      "lastVerifiedAt": "2026-12-15T22:51:48.231Z"
+      "lastVerifiedAt": "2026-12-16T14:07:36.532Z"
     },
     {
       "id": "5f71adfdf3ec591b",
@@ -155,41 +155,43 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-07T12:58:20.680Z",
-      "lastVerifiedAt": "2026-12-15T22:51:48.252Z"
+      "lastVerifiedAt": "2026-12-16T14:07:36.544Z"
     },
     {
-      "id": "8b026cd661f712de",
-      "title": "Web Engineer - JS, TS, Flutter",
-      "company": "Canonical",
-      "location": "Remote (Anywhere)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
+      "id": "663a400735febb56",
+      "title": "Software / Full-Stack / React / UI-UX Internship Programme (6 Months On-Site)",
+      "company": "Atyantik Technologies",
+      "location": "Vadodara, Gujarat",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
       "categories": [
-        "data-analyst"
+        "ui-ux",
+        "fullstack"
       ],
-      "jobType": "Full-Time Fresher",
-      "experience": "Entry-Level, Junior",
-      "fresherScore": 85,
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
       "salary": "",
-      "source": "Jobicy",
-      "applyUrl": "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
-      "snippet": "Canonical is a leading provider of open-source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering ",
-      "postedDate": "2026-12-01",
+      "source": "Atyantik Technologies Careers",
+      "applyUrl": "https://atyantik.com/careers/",
+      "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
+      "postedDate": "2026-12-16",
       "deadlineAt": null,
-      "discoveredAt": "2026-12-02T04:13:33.827Z",
+      "discoveredAt": "2026-11-18T21:15:46.209Z",
+      "employerWebsite": "https://atyantik.com/careers/",
       "glassdoor": {
         "verified": true,
         "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Canonical",
-        "websiteUrl": null,
-        "hasPhysicalAddress": false,
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Atyantik%20Technologies",
+        "websiteUrl": "https://atyantik.com/careers/",
+        "hasPhysicalAddress": true,
         "rating": null,
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-08T02:54:50.876Z",
-      "lastVerifiedAt": "2026-12-15T22:51:48.408Z"
+      "lastSeenAt": "2026-12-16T14:07:36.026Z",
+      "lastVerifiedAt": "2026-12-16T14:07:36.598Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -224,43 +226,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-15T22:51:48.165Z",
-      "lastVerifiedAt": "2026-12-15T22:51:48.433Z"
-    },
-    {
-      "id": "663a400735febb56",
-      "title": "Software / Full-Stack / React / UI-UX Internship Programme (6 Months On-Site)",
-      "company": "Atyantik Technologies",
-      "location": "Vadodara, Gujarat",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "ui-ux",
-        "fullstack"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Atyantik Technologies Careers",
-      "applyUrl": "https://atyantik.com/careers/",
-      "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
-      "postedDate": "2026-12-15",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T21:15:46.209Z",
-      "employerWebsite": "https://atyantik.com/careers/",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Atyantik%20Technologies",
-        "websiteUrl": "https://atyantik.com/careers/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-15T22:51:48.165Z",
-      "lastVerifiedAt": "2026-12-15T22:51:48.459Z"
+      "lastVerifiedAt": "2026-12-16T14:07:37.034Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -282,7 +248,7 @@
       "source": "Helios Solutions Careers",
       "applyUrl": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
       "snippet": "Direct IT Internship application portal at Helios Solutions, Vadodara for recent graduates and students.",
-      "postedDate": "2026-12-15",
+      "postedDate": "2026-12-16",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
@@ -296,8 +262,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-15T22:51:48.165Z",
-      "lastVerifiedAt": "2026-12-15T22:51:48.874Z"
+      "lastSeenAt": "2026-12-16T14:07:36.026Z",
+      "lastVerifiedAt": "2026-12-16T14:07:37.192Z"
     },
     {
       "id": "234616ebcc563687",
@@ -320,7 +286,7 @@
       "source": "Zignuts Technolab Careers",
       "applyUrl": "https://www.zignuts.com/career",
       "snippet": "Live Internship Opportunity listed on Zignuts Technolab careers page for freshers and students.",
-      "postedDate": "2026-12-15",
+      "postedDate": "2026-12-16",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:11:49.108Z",
       "glassdoor": {
@@ -333,8 +299,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-15T22:51:48.165Z",
-      "lastVerifiedAt": "2026-12-15T22:51:49.162Z",
+      "lastSeenAt": "2026-12-16T14:07:36.026Z",
+      "lastVerifiedAt": "2026-12-16T14:07:37.905Z",
       "employerWebsite": "https://www.zignuts.com/career"
     }
   ]
