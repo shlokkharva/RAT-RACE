@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-19T14:57:00.946Z",
+    "lastUpdated": "2026-12-19T19:03:22.576Z",
     "totalJobs": 8,
-    "newInLastRun": 1,
+    "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 11
+        "rawCount": 14
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -54,6 +54,40 @@
   },
   "jobs": [
     {
+      "id": "fc8ca21ac5e741e2",
+      "title": "Junior Full-Stack Developer",
+      "company": "Appetiser Apps",
+      "location": "Remote (Worldwide)",
+      "isVadodara": false,
+      "isRemote": true,
+      "workMode": "Remote",
+      "categories": [
+        "fullstack"
+      ],
+      "jobType": "Full-Time Fresher",
+      "experience": "Entry-level",
+      "fresherScore": 90,
+      "salary": "AUD 420 - 600",
+      "source": "Himalayas",
+      "applyUrl": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer",
+      "snippet": "\"Appetiser challenges me to give the best version of myself.",
+      "postedDate": "2026-12-19",
+      "deadlineAt": null,
+      "discoveredAt": "2026-12-19T14:57:00.946Z",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "website",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Appetiser%20Apps",
+        "websiteUrl": "https://www.appetiserapps.com/",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-19T14:57:00.946Z",
+      "lastVerifiedAt": "2026-12-19T14:57:00.958Z"
+    },
+    {
       "id": "255a07a515996072",
       "title": "Software Development Internship Program",
       "company": "Trevita Infotech",
@@ -85,43 +119,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-19T08:59:45.790Z",
-      "lastVerifiedAt": "2026-12-19T08:59:45.841Z"
-    },
-    {
-      "id": "5eed40f6043f4a79",
-      "title": "UI/UX & Graphic Design Internship Programme",
-      "company": "Trevita Infotech",
-      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "ui-ux"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Trevita Infotech Careers",
-      "applyUrl": "https://www.trevitainfotech.com/career",
-      "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
-      "postedDate": "2026-12-19",
-      "deadlineAt": null,
-      "discoveredAt": "2026-12-13T17:17:10.418Z",
-      "employerWebsite": "https://www.trevitainfotech.com/career",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
-        "websiteUrl": "https://www.trevitainfotech.com/career",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-19T08:59:45.790Z",
-      "lastVerifiedAt": "2026-12-19T08:59:45.890Z"
+      "lastSeenAt": "2026-12-19T19:03:22.576Z",
+      "lastVerifiedAt": "2026-12-19T19:03:22.625Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -155,8 +154,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-19T08:59:45.790Z",
-      "lastVerifiedAt": "2026-12-19T08:59:46.150Z"
+      "lastSeenAt": "2026-12-19T19:03:22.576Z",
+      "lastVerifiedAt": "2026-12-19T19:03:22.667Z"
     },
     {
       "id": "5f71adfdf3ec591b",
@@ -190,7 +189,42 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-07T12:58:20.680Z",
-      "lastVerifiedAt": "2026-12-19T08:59:45.914Z"
+      "lastVerifiedAt": "2026-12-19T19:03:22.678Z"
+    },
+    {
+      "id": "5eed40f6043f4a79",
+      "title": "UI/UX & Graphic Design Internship Programme",
+      "company": "Trevita Infotech",
+      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "ui-ux"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Trevita Infotech Careers",
+      "applyUrl": "https://www.trevitainfotech.com/career",
+      "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
+      "postedDate": "2026-12-19",
+      "deadlineAt": null,
+      "discoveredAt": "2026-12-13T17:17:10.418Z",
+      "employerWebsite": "https://www.trevitainfotech.com/career",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
+        "websiteUrl": "https://www.trevitainfotech.com/career",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-19T19:03:22.576Z",
+      "lastVerifiedAt": "2026-12-19T19:03:22.683Z"
     },
     {
       "id": "663a400735febb56",
@@ -225,8 +259,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-19T14:57:00.946Z",
-      "lastVerifiedAt": "2026-12-19T08:59:45.983Z"
+      "lastSeenAt": "2026-12-19T19:03:22.576Z",
+      "lastVerifiedAt": "2026-12-19T19:03:22.749Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -262,8 +296,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-19T14:57:00.946Z",
-      "lastVerifiedAt": "2026-12-19T08:59:46.518Z"
+      "lastSeenAt": "2026-12-19T19:03:22.576Z",
+      "lastVerifiedAt": "2026-12-19T19:03:22.925Z"
     },
     {
       "id": "234616ebcc563687",
@@ -299,43 +333,9 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-19T14:57:00.946Z",
-      "lastVerifiedAt": "2026-12-19T08:59:46.948Z",
+      "lastSeenAt": "2026-12-19T19:03:22.576Z",
+      "lastVerifiedAt": "2026-12-19T19:03:23.530Z",
       "employerWebsite": "https://www.zignuts.com/career"
-    },
-    {
-      "id": "fc8ca21ac5e741e2",
-      "title": "Junior Full-Stack Developer",
-      "company": "Appetiser Apps",
-      "location": "Remote (Worldwide)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
-      "categories": [
-        "fullstack"
-      ],
-      "jobType": "Full-Time Fresher",
-      "experience": "Entry-level",
-      "fresherScore": 90,
-      "salary": "AUD 420 - 600",
-      "source": "Himalayas",
-      "applyUrl": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer",
-      "snippet": "\"Appetiser challenges me to give the best version of myself.",
-      "postedDate": "2026-12-19",
-      "deadlineAt": null,
-      "discoveredAt": "2026-12-19T14:57:00.946Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "website",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Appetiser%20Apps",
-        "websiteUrl": "https://www.appetiserapps.com/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-19T14:57:00.946Z",
-      "lastVerifiedAt": "2026-12-19T14:57:00.958Z"
     }
   ]
 }
