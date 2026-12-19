@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-18T16:40:18.542Z",
+    "lastUpdated": "2026-12-19T08:59:45.790Z",
     "totalJobs": 7,
     "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 10
+        "rawCount": 13
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -26,12 +26,12 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 1
+        "rawCount": 2
       },
       "Jobicy": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 18
+        "rawCount": 19
       },
       "Remotive (Remote)": {
         "enabled": true,
@@ -71,7 +71,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
-      "postedDate": "2026-12-18",
+      "postedDate": "2026-12-19",
       "deadlineAt": null,
       "discoveredAt": "2026-12-13T17:17:10.418Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -85,19 +85,19 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-18T09:20:53.216Z",
-      "lastVerifiedAt": "2026-12-18T16:40:19.046Z"
+      "lastSeenAt": "2026-12-19T08:59:45.790Z",
+      "lastVerifiedAt": "2026-12-19T08:59:45.841Z"
     },
     {
-      "id": "1fbfe13b79035525",
-      "title": "Web Development Internship Programme",
+      "id": "5eed40f6043f4a79",
+      "title": "UI/UX & Graphic Design Internship Programme",
       "company": "Trevita Infotech",
       "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
       "isVadodara": true,
       "isRemote": false,
       "workMode": "Vadodara",
       "categories": [
-        "fullstack"
+        "ui-ux"
       ],
       "jobType": "Internship",
       "experience": "Internship (Fresher)",
@@ -105,8 +105,8 @@
       "salary": "",
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
-      "snippet": "4-month Full-Stack Web Development Internship Programme at Trevita Infotech, Vadodara.",
-      "postedDate": "2026-12-18",
+      "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
+      "postedDate": "2026-12-19",
       "deadlineAt": null,
       "discoveredAt": "2026-12-13T17:17:10.418Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -120,8 +120,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-18T09:20:53.216Z",
-      "lastVerifiedAt": "2026-12-18T16:40:19.047Z"
+      "lastSeenAt": "2026-12-19T08:59:45.790Z",
+      "lastVerifiedAt": "2026-12-19T08:59:45.890Z"
     },
     {
       "id": "5f71adfdf3ec591b",
@@ -155,7 +155,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-07T12:58:20.680Z",
-      "lastVerifiedAt": "2026-12-18T16:40:19.063Z"
+      "lastVerifiedAt": "2026-12-19T08:59:45.914Z"
     },
     {
       "id": "663a400735febb56",
@@ -176,7 +176,7 @@
       "source": "Atyantik Technologies Careers",
       "applyUrl": "https://atyantik.com/careers/",
       "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
-      "postedDate": "2026-12-18",
+      "postedDate": "2026-12-19",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T21:15:46.209Z",
       "employerWebsite": "https://atyantik.com/careers/",
@@ -190,19 +190,19 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-18T16:40:18.542Z",
-      "lastVerifiedAt": "2026-12-18T16:40:19.147Z"
+      "lastSeenAt": "2026-12-19T08:59:45.790Z",
+      "lastVerifiedAt": "2026-12-19T08:59:45.983Z"
     },
     {
-      "id": "5eed40f6043f4a79",
-      "title": "UI/UX & Graphic Design Internship Programme",
+      "id": "1fbfe13b79035525",
+      "title": "Web Development Internship Programme",
       "company": "Trevita Infotech",
       "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
       "isVadodara": true,
       "isRemote": false,
       "workMode": "Vadodara",
       "categories": [
-        "ui-ux"
+        "fullstack"
       ],
       "jobType": "Internship",
       "experience": "Internship (Fresher)",
@@ -210,8 +210,8 @@
       "salary": "",
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
-      "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
-      "postedDate": "2026-12-18",
+      "snippet": "4-month Full-Stack Web Development Internship Programme at Trevita Infotech, Vadodara.",
+      "postedDate": "2026-12-19",
       "deadlineAt": null,
       "discoveredAt": "2026-12-13T17:17:10.418Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -225,8 +225,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-18T09:20:53.216Z",
-      "lastVerifiedAt": "2026-12-18T16:40:19.549Z"
+      "lastSeenAt": "2026-12-19T08:59:45.790Z",
+      "lastVerifiedAt": "2026-12-19T08:59:46.150Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -248,7 +248,7 @@
       "source": "Helios Solutions Careers",
       "applyUrl": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
       "snippet": "Direct IT Internship application portal at Helios Solutions, Vadodara for recent graduates and students.",
-      "postedDate": "2026-12-18",
+      "postedDate": "2026-12-19",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
@@ -262,8 +262,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-18T16:40:18.542Z",
-      "lastVerifiedAt": "2026-12-18T16:40:19.620Z"
+      "lastSeenAt": "2026-12-19T08:59:45.790Z",
+      "lastVerifiedAt": "2026-12-19T08:59:46.518Z"
     },
     {
       "id": "234616ebcc563687",
@@ -286,7 +286,7 @@
       "source": "Zignuts Technolab Careers",
       "applyUrl": "https://www.zignuts.com/career",
       "snippet": "Live Internship Opportunity listed on Zignuts Technolab careers page for freshers and students.",
-      "postedDate": "2026-12-18",
+      "postedDate": "2026-12-19",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:11:49.108Z",
       "glassdoor": {
@@ -299,8 +299,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-18T16:40:18.542Z",
-      "lastVerifiedAt": "2026-12-18T16:40:20.378Z",
+      "lastSeenAt": "2026-12-19T08:59:45.790Z",
+      "lastVerifiedAt": "2026-12-19T08:59:46.948Z",
       "employerWebsite": "https://www.zignuts.com/career"
     }
   ]
