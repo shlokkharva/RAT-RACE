@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:16:48.670Z",
+  "updatedAt": "2026-12-19T14:57:00.945Z",
   "companies": {
     "codeatrix": {
       "company": "Codeatrix",
@@ -270,6 +270,16 @@
       "reviewsUrl": "https://www.glassdoor.co.in/Search/results.htm?keyword=Amar%20Bank",
       "websiteCheckedAt": "2026-12-09T16:16:48.669Z",
       "fetchedAt": "2026-12-09T16:16:48.670Z"
+    },
+    "appetiser apps": {
+      "company": "Appetiser Apps",
+      "verified": true,
+      "verifiedVia": "website",
+      "websiteUrl": "https://www.appetiserapps.com/",
+      "hasPhysicalAddress": true,
+      "reviewsUrl": "https://www.glassdoor.co.in/Search/results.htm?keyword=Appetiser%20Apps",
+      "websiteCheckedAt": "2026-12-19T14:57:00.945Z",
+      "fetchedAt": "2026-12-19T14:57:00.945Z"
     }
   }
 }
