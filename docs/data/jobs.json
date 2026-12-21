@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-20T16:01:14.350Z",
+    "lastUpdated": "2026-12-21T10:18:38.027Z",
     "totalJobs": 8,
     "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 13
+        "rawCount": 10
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -26,12 +26,12 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 0
+        "rawCount": 5
       },
       "Jobicy": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 15
+        "rawCount": 11
       },
       "Remotive (Remote)": {
         "enabled": true,
@@ -85,7 +85,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-19T14:57:00.946Z",
-      "lastVerifiedAt": "2026-12-20T16:01:14.362Z"
+      "lastVerifiedAt": "2026-12-21T10:18:38.041Z"
     },
     {
       "id": "255a07a515996072",
@@ -120,7 +120,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-20T16:01:14.350Z",
-      "lastVerifiedAt": "2026-12-20T16:01:14.371Z"
+      "lastVerifiedAt": "2026-12-21T10:18:38.532Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -155,7 +155,77 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-20T16:01:14.350Z",
-      "lastVerifiedAt": "2026-12-20T16:01:14.393Z"
+      "lastVerifiedAt": "2026-12-21T10:18:38.544Z"
+    },
+    {
+      "id": "5f71adfdf3ec591b",
+      "title": "Business Analyst",
+      "company": "thinkbridge",
+      "location": "Remote (India)",
+      "isVadodara": false,
+      "isRemote": true,
+      "workMode": "Remote",
+      "categories": [
+        "data-analyst"
+      ],
+      "jobType": "Full-Time Fresher",
+      "experience": "Entry-level",
+      "fresherScore": 70,
+      "salary": "",
+      "source": "Himalayas",
+      "applyUrl": "https://himalayas.app/companies/thinkbridge/jobs/business-analyst",
+      "snippet": "This is a remote position. About thinkbridge thinkbridge builds the business systems growing companies run on: ERP replacements, connected systems, AI agents inside real workflows and modernized legacy software.",
+      "postedDate": "2026-12-07",
+      "deadlineAt": null,
+      "discoveredAt": "2026-12-07T12:58:20.680Z",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "website",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=thinkbridge",
+        "websiteUrl": "https://www.thinkbridge.com/",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-07T12:58:20.680Z",
+      "lastVerifiedAt": "2026-12-21T10:18:38.572Z"
+    },
+    {
+      "id": "663a400735febb56",
+      "title": "Software / Full-Stack / React / UI-UX Internship Programme (6 Months On-Site)",
+      "company": "Atyantik Technologies",
+      "location": "Vadodara, Gujarat",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "ui-ux",
+        "fullstack"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Atyantik Technologies Careers",
+      "applyUrl": "https://atyantik.com/careers/",
+      "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
+      "postedDate": "2026-12-21",
+      "deadlineAt": null,
+      "discoveredAt": "2026-11-18T21:15:46.209Z",
+      "employerWebsite": "https://atyantik.com/careers/",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Atyantik%20Technologies",
+        "websiteUrl": "https://atyantik.com/careers/",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-21T10:18:38.027Z",
+      "lastVerifiedAt": "2026-12-21T10:18:38.817Z"
     },
     {
       "id": "5eed40f6043f4a79",
@@ -190,77 +260,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-20T16:01:14.350Z",
-      "lastVerifiedAt": "2026-12-20T16:01:14.407Z"
-    },
-    {
-      "id": "5f71adfdf3ec591b",
-      "title": "Business Analyst",
-      "company": "thinkbridge",
-      "location": "Remote (India)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
-      "categories": [
-        "data-analyst"
-      ],
-      "jobType": "Full-Time Fresher",
-      "experience": "Entry-level",
-      "fresherScore": 70,
-      "salary": "",
-      "source": "Himalayas",
-      "applyUrl": "https://himalayas.app/companies/thinkbridge/jobs/business-analyst",
-      "snippet": "This is a remote position. About thinkbridge thinkbridge builds the business systems growing companies run on: ERP replacements, connected systems, AI agents inside real workflows and modernized legacy software.",
-      "postedDate": "2026-12-07",
-      "deadlineAt": null,
-      "discoveredAt": "2026-12-07T12:58:20.680Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "website",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=thinkbridge",
-        "websiteUrl": "https://www.thinkbridge.com/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-07T12:58:20.680Z",
-      "lastVerifiedAt": "2026-12-20T16:01:14.420Z"
-    },
-    {
-      "id": "663a400735febb56",
-      "title": "Software / Full-Stack / React / UI-UX Internship Programme (6 Months On-Site)",
-      "company": "Atyantik Technologies",
-      "location": "Vadodara, Gujarat",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "ui-ux",
-        "fullstack"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Atyantik Technologies Careers",
-      "applyUrl": "https://atyantik.com/careers/",
-      "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
-      "postedDate": "2026-12-20",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T21:15:46.209Z",
-      "employerWebsite": "https://atyantik.com/careers/",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Atyantik%20Technologies",
-        "websiteUrl": "https://atyantik.com/careers/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-20T16:01:14.350Z",
-      "lastVerifiedAt": "2026-12-20T16:01:14.525Z"
+      "lastVerifiedAt": "2026-12-21T10:18:39.036Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -282,7 +282,7 @@
       "source": "Helios Solutions Careers",
       "applyUrl": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
       "snippet": "Direct IT Internship application portal at Helios Solutions, Vadodara for recent graduates and students.",
-      "postedDate": "2026-12-20",
+      "postedDate": "2026-12-21",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
@@ -296,8 +296,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-20T16:01:14.350Z",
-      "lastVerifiedAt": "2026-12-20T16:01:14.784Z"
+      "lastSeenAt": "2026-12-21T10:18:38.027Z",
+      "lastVerifiedAt": "2026-12-21T10:18:39.305Z"
     },
     {
       "id": "234616ebcc563687",
@@ -320,7 +320,7 @@
       "source": "Zignuts Technolab Careers",
       "applyUrl": "https://www.zignuts.com/career",
       "snippet": "Live Internship Opportunity listed on Zignuts Technolab careers page for freshers and students.",
-      "postedDate": "2026-12-20",
+      "postedDate": "2026-12-21",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:11:49.108Z",
       "glassdoor": {
@@ -333,8 +333,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-20T16:01:14.350Z",
-      "lastVerifiedAt": "2026-12-20T16:01:15.153Z",
+      "lastSeenAt": "2026-12-21T10:18:38.027Z",
+      "lastVerifiedAt": "2026-12-21T10:18:39.828Z",
       "employerWebsite": "https://www.zignuts.com/career"
     }
   ]
