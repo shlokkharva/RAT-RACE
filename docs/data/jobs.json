@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-21T10:18:38.027Z",
-    "totalJobs": 8,
+    "lastUpdated": "2026-12-21T20:08:41.448Z",
+    "totalJobs": 7,
     "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 10
+        "rawCount": 14
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -26,7 +26,7 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 5
+        "rawCount": 2
       },
       "Jobicy": {
         "enabled": true,
@@ -85,7 +85,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-19T14:57:00.946Z",
-      "lastVerifiedAt": "2026-12-21T10:18:38.041Z"
+      "lastVerifiedAt": "2026-12-21T20:08:41.473Z"
     },
     {
       "id": "255a07a515996072",
@@ -105,7 +105,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
-      "postedDate": "2026-12-20",
+      "postedDate": "2026-12-21",
       "deadlineAt": null,
       "discoveredAt": "2026-12-13T17:17:10.418Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -119,8 +119,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-20T16:01:14.350Z",
-      "lastVerifiedAt": "2026-12-21T10:18:38.532Z"
+      "lastSeenAt": "2026-12-21T20:08:41.448Z",
+      "lastVerifiedAt": "2026-12-21T20:08:41.768Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -140,7 +140,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "4-month Full-Stack Web Development Internship Programme at Trevita Infotech, Vadodara.",
-      "postedDate": "2026-12-20",
+      "postedDate": "2026-12-21",
       "deadlineAt": null,
       "discoveredAt": "2026-12-13T17:17:10.418Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -154,42 +154,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-20T16:01:14.350Z",
-      "lastVerifiedAt": "2026-12-21T10:18:38.544Z"
-    },
-    {
-      "id": "5f71adfdf3ec591b",
-      "title": "Business Analyst",
-      "company": "thinkbridge",
-      "location": "Remote (India)",
-      "isVadodara": false,
-      "isRemote": true,
-      "workMode": "Remote",
-      "categories": [
-        "data-analyst"
-      ],
-      "jobType": "Full-Time Fresher",
-      "experience": "Entry-level",
-      "fresherScore": 70,
-      "salary": "",
-      "source": "Himalayas",
-      "applyUrl": "https://himalayas.app/companies/thinkbridge/jobs/business-analyst",
-      "snippet": "This is a remote position. About thinkbridge thinkbridge builds the business systems growing companies run on: ERP replacements, connected systems, AI agents inside real workflows and modernized legacy software.",
-      "postedDate": "2026-12-07",
-      "deadlineAt": null,
-      "discoveredAt": "2026-12-07T12:58:20.680Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "website",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=thinkbridge",
-        "websiteUrl": "https://www.thinkbridge.com/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-07T12:58:20.680Z",
-      "lastVerifiedAt": "2026-12-21T10:18:38.572Z"
+      "lastSeenAt": "2026-12-21T20:08:41.448Z",
+      "lastVerifiedAt": "2026-12-21T20:08:41.854Z"
     },
     {
       "id": "663a400735febb56",
@@ -224,8 +190,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-21T10:18:38.027Z",
-      "lastVerifiedAt": "2026-12-21T10:18:38.817Z"
+      "lastSeenAt": "2026-12-21T20:08:41.448Z",
+      "lastVerifiedAt": "2026-12-21T20:08:42.040Z"
     },
     {
       "id": "5eed40f6043f4a79",
@@ -245,7 +211,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
-      "postedDate": "2026-12-20",
+      "postedDate": "2026-12-21",
       "deadlineAt": null,
       "discoveredAt": "2026-12-13T17:17:10.418Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -259,8 +225,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-20T16:01:14.350Z",
-      "lastVerifiedAt": "2026-12-21T10:18:39.036Z"
+      "lastSeenAt": "2026-12-21T20:08:41.448Z",
+      "lastVerifiedAt": "2026-12-21T20:08:42.081Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -296,8 +262,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-21T10:18:38.027Z",
-      "lastVerifiedAt": "2026-12-21T10:18:39.305Z"
+      "lastSeenAt": "2026-12-21T20:08:41.448Z",
+      "lastVerifiedAt": "2026-12-21T20:08:42.577Z"
     },
     {
       "id": "234616ebcc563687",
@@ -333,8 +299,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-21T10:18:38.027Z",
-      "lastVerifiedAt": "2026-12-21T10:18:39.828Z",
+      "lastSeenAt": "2026-12-21T20:08:41.448Z",
+      "lastVerifiedAt": "2026-12-21T20:08:42.846Z",
       "employerWebsite": "https://www.zignuts.com/career"
     }
   ]
