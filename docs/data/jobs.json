@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-21T20:08:41.448Z",
+    "lastUpdated": "2026-12-22T09:58:29.317Z",
     "totalJobs": 7,
     "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 14
+        "rawCount": 10
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -31,7 +31,7 @@
       "Jobicy": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 11
+        "rawCount": 20
       },
       "Remotive (Remote)": {
         "enabled": true,
@@ -85,7 +85,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-19T14:57:00.946Z",
-      "lastVerifiedAt": "2026-12-21T20:08:41.473Z"
+      "lastVerifiedAt": "2026-12-22T09:58:29.329Z"
     },
     {
       "id": "255a07a515996072",
@@ -120,7 +120,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-21T20:08:41.448Z",
-      "lastVerifiedAt": "2026-12-21T20:08:41.768Z"
+      "lastVerifiedAt": "2026-12-22T09:58:29.820Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -155,7 +155,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-21T20:08:41.448Z",
-      "lastVerifiedAt": "2026-12-21T20:08:41.854Z"
+      "lastVerifiedAt": "2026-12-22T09:58:29.832Z"
     },
     {
       "id": "663a400735febb56",
@@ -176,7 +176,7 @@
       "source": "Atyantik Technologies Careers",
       "applyUrl": "https://atyantik.com/careers/",
       "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
-      "postedDate": "2026-12-21",
+      "postedDate": "2026-12-22",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T21:15:46.209Z",
       "employerWebsite": "https://atyantik.com/careers/",
@@ -190,8 +190,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-21T20:08:41.448Z",
-      "lastVerifiedAt": "2026-12-21T20:08:42.040Z"
+      "lastSeenAt": "2026-12-22T09:58:29.317Z",
+      "lastVerifiedAt": "2026-12-22T09:58:29.891Z"
     },
     {
       "id": "5eed40f6043f4a79",
@@ -226,7 +226,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-21T20:08:41.448Z",
-      "lastVerifiedAt": "2026-12-21T20:08:42.081Z"
+      "lastVerifiedAt": "2026-12-22T09:58:30.322Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -248,7 +248,7 @@
       "source": "Helios Solutions Careers",
       "applyUrl": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
       "snippet": "Direct IT Internship application portal at Helios Solutions, Vadodara for recent graduates and students.",
-      "postedDate": "2026-12-21",
+      "postedDate": "2026-12-22",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
@@ -262,8 +262,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-21T20:08:41.448Z",
-      "lastVerifiedAt": "2026-12-21T20:08:42.577Z"
+      "lastSeenAt": "2026-12-22T09:58:29.317Z",
+      "lastVerifiedAt": "2026-12-22T09:58:30.444Z"
     },
     {
       "id": "234616ebcc563687",
@@ -286,7 +286,7 @@
       "source": "Zignuts Technolab Careers",
       "applyUrl": "https://www.zignuts.com/career",
       "snippet": "Live Internship Opportunity listed on Zignuts Technolab careers page for freshers and students.",
-      "postedDate": "2026-12-21",
+      "postedDate": "2026-12-22",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:11:49.108Z",
       "glassdoor": {
@@ -299,8 +299,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-21T20:08:41.448Z",
-      "lastVerifiedAt": "2026-12-21T20:08:42.846Z",
+      "lastSeenAt": "2026-12-22T09:58:29.317Z",
+      "lastVerifiedAt": "2026-12-22T09:58:31.596Z",
       "employerWebsite": "https://www.zignuts.com/career"
     }
   ]
