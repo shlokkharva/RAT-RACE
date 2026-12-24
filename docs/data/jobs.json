@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-24T09:59:56.935Z",
+    "lastUpdated": "2026-12-24T17:36:46.474Z",
     "totalJobs": 7,
     "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 23
+        "rawCount": 14
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -26,7 +26,7 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 14
+        "rawCount": 0
       },
       "Jobicy": {
         "enabled": true,
@@ -85,42 +85,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-19T14:57:00.946Z",
-      "lastVerifiedAt": "2026-12-24T09:59:56.954Z"
-    },
-    {
-      "id": "255a07a515996072",
-      "title": "Software Development Internship Program",
-      "company": "Trevita Infotech",
-      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "fullstack"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Trevita Infotech Careers",
-      "applyUrl": "https://www.trevitainfotech.com/career",
-      "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
-      "postedDate": "2026-12-24",
-      "deadlineAt": null,
-      "discoveredAt": "2026-12-13T17:17:10.418Z",
-      "employerWebsite": "https://www.trevitainfotech.com/career",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
-        "websiteUrl": "https://www.trevitainfotech.com/career",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-24T09:59:56.935Z",
-      "lastVerifiedAt": "2026-12-24T09:59:57.181Z"
+      "lastVerifiedAt": "2026-12-24T17:36:46.490Z"
     },
     {
       "id": "5eed40f6043f4a79",
@@ -154,8 +119,43 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-24T09:59:56.935Z",
-      "lastVerifiedAt": "2026-12-24T09:59:57.208Z"
+      "lastSeenAt": "2026-12-24T17:36:46.474Z",
+      "lastVerifiedAt": "2026-12-24T17:36:46.752Z"
+    },
+    {
+      "id": "255a07a515996072",
+      "title": "Software Development Internship Program",
+      "company": "Trevita Infotech",
+      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "fullstack"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Trevita Infotech Careers",
+      "applyUrl": "https://www.trevitainfotech.com/career",
+      "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
+      "postedDate": "2026-12-24",
+      "deadlineAt": null,
+      "discoveredAt": "2026-12-13T17:17:10.418Z",
+      "employerWebsite": "https://www.trevitainfotech.com/career",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
+        "websiteUrl": "https://www.trevitainfotech.com/career",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-24T17:36:46.474Z",
+      "lastVerifiedAt": "2026-12-24T17:36:46.803Z"
     },
     {
       "id": "663a400735febb56",
@@ -190,8 +190,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-24T09:59:56.935Z",
-      "lastVerifiedAt": "2026-12-24T09:59:57.251Z"
+      "lastSeenAt": "2026-12-24T17:36:46.474Z",
+      "lastVerifiedAt": "2026-12-24T17:36:46.878Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -225,8 +225,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-24T09:59:56.935Z",
-      "lastVerifiedAt": "2026-12-24T09:59:57.423Z"
+      "lastSeenAt": "2026-12-24T17:36:46.474Z",
+      "lastVerifiedAt": "2026-12-24T17:36:46.990Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -262,8 +262,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-24T09:59:56.935Z",
-      "lastVerifiedAt": "2026-12-24T09:59:57.794Z"
+      "lastSeenAt": "2026-12-24T17:36:46.474Z",
+      "lastVerifiedAt": "2026-12-24T17:36:47.417Z"
     },
     {
       "id": "234616ebcc563687",
@@ -299,8 +299,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-24T09:59:56.935Z",
-      "lastVerifiedAt": "2026-12-24T09:59:58.172Z",
+      "lastSeenAt": "2026-12-24T17:36:46.474Z",
+      "lastVerifiedAt": "2026-12-24T17:36:47.770Z",
       "employerWebsite": "https://www.zignuts.com/career"
     }
   ]
