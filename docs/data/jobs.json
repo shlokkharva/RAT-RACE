@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-24T17:36:46.474Z",
-    "totalJobs": 7,
+    "lastUpdated": "2026-12-25T10:05:35.192Z",
+    "totalJobs": 6,
     "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 14
+        "rawCount": 13
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -26,12 +26,12 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 0
+        "rawCount": 1
       },
       "Jobicy": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 17
+        "rawCount": 12
       },
       "Remotive (Remote)": {
         "enabled": true,
@@ -85,7 +85,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-19T14:57:00.946Z",
-      "lastVerifiedAt": "2026-12-24T17:36:46.490Z"
+      "lastVerifiedAt": "2026-12-25T10:05:35.226Z"
     },
     {
       "id": "5eed40f6043f4a79",
@@ -105,7 +105,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
-      "postedDate": "2026-12-24",
+      "postedDate": "2026-12-25",
       "deadlineAt": null,
       "discoveredAt": "2026-12-13T17:17:10.418Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -119,8 +119,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-24T17:36:46.474Z",
-      "lastVerifiedAt": "2026-12-24T17:36:46.752Z"
+      "lastSeenAt": "2026-12-25T10:05:35.192Z",
+      "lastVerifiedAt": "2026-12-25T10:05:36.909Z"
     },
     {
       "id": "255a07a515996072",
@@ -140,7 +140,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
-      "postedDate": "2026-12-24",
+      "postedDate": "2026-12-25",
       "deadlineAt": null,
       "discoveredAt": "2026-12-13T17:17:10.418Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -154,8 +154,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-24T17:36:46.474Z",
-      "lastVerifiedAt": "2026-12-24T17:36:46.803Z"
+      "lastSeenAt": "2026-12-25T10:05:35.192Z",
+      "lastVerifiedAt": "2026-12-25T10:05:36.911Z"
     },
     {
       "id": "663a400735febb56",
@@ -176,7 +176,7 @@
       "source": "Atyantik Technologies Careers",
       "applyUrl": "https://atyantik.com/careers/",
       "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
-      "postedDate": "2026-12-24",
+      "postedDate": "2026-12-25",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T21:15:46.209Z",
       "employerWebsite": "https://atyantik.com/careers/",
@@ -190,8 +190,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-24T17:36:46.474Z",
-      "lastVerifiedAt": "2026-12-24T17:36:46.878Z"
+      "lastSeenAt": "2026-12-25T10:05:35.192Z",
+      "lastVerifiedAt": "2026-12-25T10:05:37.000Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -211,7 +211,7 @@
       "source": "Trevita Infotech Careers",
       "applyUrl": "https://www.trevitainfotech.com/career",
       "snippet": "4-month Full-Stack Web Development Internship Programme at Trevita Infotech, Vadodara.",
-      "postedDate": "2026-12-24",
+      "postedDate": "2026-12-25",
       "deadlineAt": null,
       "discoveredAt": "2026-12-13T17:17:10.418Z",
       "employerWebsite": "https://www.trevitainfotech.com/career",
@@ -225,8 +225,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-24T17:36:46.474Z",
-      "lastVerifiedAt": "2026-12-24T17:36:46.990Z"
+      "lastSeenAt": "2026-12-25T10:05:35.192Z",
+      "lastVerifiedAt": "2026-12-25T10:05:37.206Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -248,7 +248,7 @@
       "source": "Helios Solutions Careers",
       "applyUrl": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
       "snippet": "Direct IT Internship application portal at Helios Solutions, Vadodara for recent graduates and students.",
-      "postedDate": "2026-12-24",
+      "postedDate": "2026-12-25",
       "deadlineAt": null,
       "discoveredAt": "2026-11-18T10:45:09.445Z",
       "employerWebsite": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
@@ -262,46 +262,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-24T17:36:46.474Z",
-      "lastVerifiedAt": "2026-12-24T17:36:47.417Z"
-    },
-    {
-      "id": "234616ebcc563687",
-      "title": "Software / Full-Stack / MERN / Python / UI-UX Internship Opportunity",
-      "company": "Zignuts Technolab",
-      "location": "Vadodara, Gujarat",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "ui-ux",
-        "mern",
-        "fullstack",
-        "python"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship / Fresher",
-      "fresherScore": 98,
-      "salary": "",
-      "source": "Zignuts Technolab Careers",
-      "applyUrl": "https://www.zignuts.com/career",
-      "snippet": "Live Internship Opportunity listed on Zignuts Technolab careers page for freshers and students.",
-      "postedDate": "2026-12-24",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:11:49.108Z",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Zignuts%20Technolab",
-        "websiteUrl": "https://www.zignuts.com/career",
-        "hasPhysicalAddress": false,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-24T17:36:46.474Z",
-      "lastVerifiedAt": "2026-12-24T17:36:47.770Z",
-      "employerWebsite": "https://www.zignuts.com/career"
+      "lastSeenAt": "2026-12-25T10:05:35.192Z",
+      "lastVerifiedAt": "2026-12-25T10:05:37.976Z"
     }
   ]
 }
