@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-25T10:05:35.192Z",
-    "totalJobs": 6,
-    "newInLastRun": 0,
+    "lastUpdated": "2026-12-25T17:33:24.642Z",
+    "totalJobs": 7,
+    "newInLastRun": 1,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 13
+        "rawCount": 14
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -26,12 +26,12 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 1
+        "rawCount": 0
       },
       "Jobicy": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 12
+        "rawCount": 13
       },
       "Remotive (Remote)": {
         "enabled": true,
@@ -85,7 +85,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-19T14:57:00.946Z",
-      "lastVerifiedAt": "2026-12-25T10:05:35.226Z"
+      "lastVerifiedAt": "2026-12-25T17:33:24.677Z"
     },
     {
       "id": "5eed40f6043f4a79",
@@ -119,8 +119,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-25T10:05:35.192Z",
-      "lastVerifiedAt": "2026-12-25T10:05:36.909Z"
+      "lastSeenAt": "2026-12-25T17:33:24.642Z",
+      "lastVerifiedAt": "2026-12-25T17:33:24.992Z"
     },
     {
       "id": "255a07a515996072",
@@ -154,8 +154,43 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-25T10:05:35.192Z",
-      "lastVerifiedAt": "2026-12-25T10:05:36.911Z"
+      "lastSeenAt": "2026-12-25T17:33:24.642Z",
+      "lastVerifiedAt": "2026-12-25T17:33:25.236Z"
+    },
+    {
+      "id": "1fbfe13b79035525",
+      "title": "Web Development Internship Programme",
+      "company": "Trevita Infotech",
+      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "fullstack"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Trevita Infotech Careers",
+      "applyUrl": "https://www.trevitainfotech.com/career",
+      "snippet": "4-month Full-Stack Web Development Internship Programme at Trevita Infotech, Vadodara.",
+      "postedDate": "2026-12-25",
+      "deadlineAt": null,
+      "discoveredAt": "2026-12-13T17:17:10.418Z",
+      "employerWebsite": "https://www.trevitainfotech.com/career",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
+        "websiteUrl": "https://www.trevitainfotech.com/career",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-25T17:33:24.642Z",
+      "lastVerifiedAt": "2026-12-25T17:33:25.477Z"
     },
     {
       "id": "663a400735febb56",
@@ -190,43 +225,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-25T10:05:35.192Z",
-      "lastVerifiedAt": "2026-12-25T10:05:37.000Z"
-    },
-    {
-      "id": "1fbfe13b79035525",
-      "title": "Web Development Internship Programme",
-      "company": "Trevita Infotech",
-      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "fullstack"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Trevita Infotech Careers",
-      "applyUrl": "https://www.trevitainfotech.com/career",
-      "snippet": "4-month Full-Stack Web Development Internship Programme at Trevita Infotech, Vadodara.",
-      "postedDate": "2026-12-25",
-      "deadlineAt": null,
-      "discoveredAt": "2026-12-13T17:17:10.418Z",
-      "employerWebsite": "https://www.trevitainfotech.com/career",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
-        "websiteUrl": "https://www.trevitainfotech.com/career",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-25T10:05:35.192Z",
-      "lastVerifiedAt": "2026-12-25T10:05:37.206Z"
+      "lastSeenAt": "2026-12-25T17:33:24.642Z",
+      "lastVerifiedAt": "2026-12-25T17:33:25.688Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -262,8 +262,46 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-25T10:05:35.192Z",
-      "lastVerifiedAt": "2026-12-25T10:05:37.976Z"
+      "lastSeenAt": "2026-12-25T17:33:24.642Z",
+      "lastVerifiedAt": "2026-12-25T17:33:26.455Z"
+    },
+    {
+      "id": "234616ebcc563687",
+      "title": "Software / Full-Stack / MERN / Python / UI-UX Internship Opportunity",
+      "company": "Zignuts Technolab",
+      "location": "Vadodara, Gujarat",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "ui-ux",
+        "mern",
+        "fullstack",
+        "python"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship / Fresher",
+      "fresherScore": 98,
+      "salary": "",
+      "source": "Zignuts Technolab Careers",
+      "applyUrl": "https://www.zignuts.com/career",
+      "snippet": "Live Internship Opportunity listed on Zignuts Technolab careers page for freshers and students.",
+      "postedDate": "2026-12-25",
+      "deadlineAt": null,
+      "discoveredAt": "2026-12-25T17:33:24.642Z",
+      "employerWebsite": "https://www.zignuts.com/career",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Zignuts%20Technolab",
+        "websiteUrl": "https://www.zignuts.com/career",
+        "hasPhysicalAddress": false,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-25T17:33:24.642Z",
+      "lastVerifiedAt": "2026-12-25T17:33:26.597Z"
     }
   ]
 }
