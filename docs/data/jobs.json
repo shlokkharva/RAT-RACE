@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-26T09:37:45.698Z",
+    "lastUpdated": "2026-12-26T16:48:25.769Z",
     "totalJobs": 7,
     "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 13
+        "rawCount": 10
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -26,12 +26,12 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 0
+        "rawCount": 1
       },
       "Jobicy": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 6
+        "rawCount": 11
       },
       "Remotive (Remote)": {
         "enabled": true,
@@ -85,7 +85,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-19T14:57:00.946Z",
-      "lastVerifiedAt": "2026-12-26T09:37:45.708Z"
+      "lastVerifiedAt": "2026-12-26T16:48:25.778Z"
     },
     {
       "id": "5eed40f6043f4a79",
@@ -120,42 +120,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-26T09:37:45.698Z",
-      "lastVerifiedAt": "2026-12-26T09:37:45.926Z"
-    },
-    {
-      "id": "255a07a515996072",
-      "title": "Software Development Internship Program",
-      "company": "Trevita Infotech",
-      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "fullstack"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Trevita Infotech Careers",
-      "applyUrl": "https://www.trevitainfotech.com/career",
-      "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
-      "postedDate": "2026-12-26",
-      "deadlineAt": null,
-      "discoveredAt": "2026-12-13T17:17:10.418Z",
-      "employerWebsite": "https://www.trevitainfotech.com/career",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
-        "websiteUrl": "https://www.trevitainfotech.com/career",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-26T09:37:45.698Z",
-      "lastVerifiedAt": "2026-12-26T09:37:46.154Z"
+      "lastVerifiedAt": "2026-12-26T16:48:26.282Z"
     },
     {
       "id": "234616ebcc563687",
@@ -192,8 +157,43 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
+      "lastSeenAt": "2026-12-26T16:48:25.769Z",
+      "lastVerifiedAt": "2026-12-26T16:48:26.420Z"
+    },
+    {
+      "id": "255a07a515996072",
+      "title": "Software Development Internship Program",
+      "company": "Trevita Infotech",
+      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "fullstack"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Trevita Infotech Careers",
+      "applyUrl": "https://www.trevitainfotech.com/career",
+      "snippet": "Live-project 6-month Software Development Internship at Trevita Infotech, Alkapuri, Vadodara (Full Stack, Web & Software Dev).",
+      "postedDate": "2026-12-26",
+      "deadlineAt": null,
+      "discoveredAt": "2026-12-13T17:17:10.418Z",
+      "employerWebsite": "https://www.trevitainfotech.com/career",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
+        "websiteUrl": "https://www.trevitainfotech.com/career",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
       "lastSeenAt": "2026-12-26T09:37:45.698Z",
-      "lastVerifiedAt": "2026-12-26T09:37:46.322Z"
+      "lastVerifiedAt": "2026-12-26T16:48:26.786Z"
     },
     {
       "id": "663a400735febb56",
@@ -228,8 +228,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-26T09:37:45.698Z",
-      "lastVerifiedAt": "2026-12-26T09:37:46.372Z"
+      "lastSeenAt": "2026-12-26T16:48:25.769Z",
+      "lastVerifiedAt": "2026-12-26T16:48:26.854Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -264,7 +264,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-26T09:37:45.698Z",
-      "lastVerifiedAt": "2026-12-26T09:37:46.388Z"
+      "lastVerifiedAt": "2026-12-26T16:48:26.923Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -300,8 +300,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-26T09:37:45.698Z",
-      "lastVerifiedAt": "2026-12-26T09:37:46.740Z"
+      "lastSeenAt": "2026-12-26T16:48:25.769Z",
+      "lastVerifiedAt": "2026-12-26T16:48:27.221Z"
     }
   ]
 }
