@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:57:00.945Z",
+  "updatedAt": "2026-12-27T09:58:46.148Z",
   "companies": {
     "codeatrix": {
       "company": "Codeatrix",
@@ -280,6 +280,16 @@
       "reviewsUrl": "https://www.glassdoor.co.in/Search/results.htm?keyword=Appetiser%20Apps",
       "websiteCheckedAt": "2026-12-19T14:57:00.945Z",
       "fetchedAt": "2026-12-19T14:57:00.945Z"
+    },
+    "clear demand": {
+      "company": "Clear Demand",
+      "verified": true,
+      "verifiedVia": "website",
+      "websiteUrl": "https://cleardemand.com/",
+      "hasPhysicalAddress": true,
+      "reviewsUrl": "https://www.glassdoor.co.in/Search/results.htm?keyword=Clear%20Demand",
+      "websiteCheckedAt": "2026-12-27T09:58:46.147Z",
+      "fetchedAt": "2026-12-27T09:58:46.147Z"
     }
   }
 }
