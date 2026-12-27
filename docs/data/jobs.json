@@ -8,9 +8,9 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-27T09:58:46.148Z",
+    "lastUpdated": "2026-12-27T17:19:02.128Z",
     "totalJobs": 8,
-    "newInLastRun": 1,
+    "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
@@ -26,12 +26,12 @@
       "Himalayas": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 5
+        "rawCount": 0
       },
       "Jobicy": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 9
+        "rawCount": 6
       },
       "Remotive (Remote)": {
         "enabled": true,
@@ -85,7 +85,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-27T09:58:46.148Z",
-      "lastVerifiedAt": "2026-12-27T09:58:46.177Z"
+      "lastVerifiedAt": "2026-12-27T17:19:02.141Z"
     },
     {
       "id": "fc8ca21ac5e741e2",
@@ -119,42 +119,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-19T14:57:00.946Z",
-      "lastVerifiedAt": "2026-12-27T09:58:46.194Z"
-    },
-    {
-      "id": "5eed40f6043f4a79",
-      "title": "UI/UX & Graphic Design Internship Programme",
-      "company": "Trevita Infotech",
-      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "ui-ux"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Trevita Infotech Careers",
-      "applyUrl": "https://www.trevitainfotech.com/career",
-      "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
-      "postedDate": "2026-12-27",
-      "deadlineAt": null,
-      "discoveredAt": "2026-12-13T17:17:10.418Z",
-      "employerWebsite": "https://www.trevitainfotech.com/career",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
-        "websiteUrl": "https://www.trevitainfotech.com/career",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-27T09:58:46.148Z",
-      "lastVerifiedAt": "2026-12-27T09:58:46.423Z"
+      "lastVerifiedAt": "2026-12-27T17:19:02.160Z"
     },
     {
       "id": "255a07a515996072",
@@ -188,8 +153,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-27T09:58:46.148Z",
-      "lastVerifiedAt": "2026-12-27T09:58:46.655Z"
+      "lastSeenAt": "2026-12-27T17:19:02.128Z",
+      "lastVerifiedAt": "2026-12-27T17:19:02.178Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -223,8 +188,116 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-27T09:58:46.148Z",
-      "lastVerifiedAt": "2026-12-27T09:58:46.877Z"
+      "lastSeenAt": "2026-12-27T17:19:02.128Z",
+      "lastVerifiedAt": "2026-12-27T17:19:02.195Z"
+    },
+    {
+      "id": "5eed40f6043f4a79",
+      "title": "UI/UX & Graphic Design Internship Programme",
+      "company": "Trevita Infotech",
+      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "ui-ux"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Trevita Infotech Careers",
+      "applyUrl": "https://www.trevitainfotech.com/career",
+      "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
+      "postedDate": "2026-12-27",
+      "deadlineAt": null,
+      "discoveredAt": "2026-12-13T17:17:10.418Z",
+      "employerWebsite": "https://www.trevitainfotech.com/career",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
+        "websiteUrl": "https://www.trevitainfotech.com/career",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-27T17:19:02.128Z",
+      "lastVerifiedAt": "2026-12-27T17:19:02.212Z"
+    },
+    {
+      "id": "663a400735febb56",
+      "title": "Software / Full-Stack / React / UI-UX Internship Programme (6 Months On-Site)",
+      "company": "Atyantik Technologies",
+      "location": "Vadodara, Gujarat",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "ui-ux",
+        "fullstack"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Atyantik Technologies Careers",
+      "applyUrl": "https://atyantik.com/careers/",
+      "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
+      "postedDate": "2026-12-27",
+      "deadlineAt": null,
+      "discoveredAt": "2026-11-18T21:15:46.209Z",
+      "employerWebsite": "https://atyantik.com/careers/",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Atyantik%20Technologies",
+        "websiteUrl": "https://atyantik.com/careers/",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-27T17:19:02.128Z",
+      "lastVerifiedAt": "2026-12-27T17:19:02.291Z"
+    },
+    {
+      "id": "cfb5057a488678b1",
+      "title": "IT / Web Development / Python / UI-UX Internship",
+      "company": "Helios Solutions",
+      "location": "Vadodara, Gujarat",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "ui-ux",
+        "fullstack",
+        "python"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship / Fresher",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Helios Solutions Careers",
+      "applyUrl": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
+      "snippet": "Direct IT Internship application portal at Helios Solutions, Vadodara for recent graduates and students.",
+      "postedDate": "2026-12-27",
+      "deadlineAt": null,
+      "discoveredAt": "2026-11-18T10:45:09.445Z",
+      "employerWebsite": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Helios%20Solutions",
+        "websiteUrl": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
+        "hasPhysicalAddress": false,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-27T17:19:02.128Z",
+      "lastVerifiedAt": "2026-12-27T17:19:02.658Z"
     },
     {
       "id": "234616ebcc563687",
@@ -261,81 +334,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-27T09:58:46.148Z",
-      "lastVerifiedAt": "2026-12-27T09:58:47.197Z"
-    },
-    {
-      "id": "663a400735febb56",
-      "title": "Software / Full-Stack / React / UI-UX Internship Programme (6 Months On-Site)",
-      "company": "Atyantik Technologies",
-      "location": "Vadodara, Gujarat",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "ui-ux",
-        "fullstack"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Atyantik Technologies Careers",
-      "applyUrl": "https://atyantik.com/careers/",
-      "snippet": "6-month on-site Internship Programme at Atyantik Technologies, Vadodara for final-year students and graduates.",
-      "postedDate": "2026-12-27",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T21:15:46.209Z",
-      "employerWebsite": "https://atyantik.com/careers/",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Atyantik%20Technologies",
-        "websiteUrl": "https://atyantik.com/careers/",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-27T09:58:46.148Z",
-      "lastVerifiedAt": "2026-12-27T09:58:47.385Z"
-    },
-    {
-      "id": "cfb5057a488678b1",
-      "title": "IT / Web Development / Python / UI-UX Internship",
-      "company": "Helios Solutions",
-      "location": "Vadodara, Gujarat",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "ui-ux",
-        "fullstack",
-        "python"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship / Fresher",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Helios Solutions Careers",
-      "applyUrl": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
-      "snippet": "Direct IT Internship application portal at Helios Solutions, Vadodara for recent graduates and students.",
-      "postedDate": "2026-12-27",
-      "deadlineAt": null,
-      "discoveredAt": "2026-11-18T10:45:09.445Z",
-      "employerWebsite": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Helios%20Solutions",
-        "websiteUrl": "https://www.heliossolutions.co/connect-with-us/apply-for-internship/",
-        "hasPhysicalAddress": false,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-27T09:58:46.148Z",
-      "lastVerifiedAt": "2026-12-27T09:58:47.775Z"
+      "lastSeenAt": "2026-12-27T17:19:02.128Z",
+      "lastVerifiedAt": "2026-12-27T17:19:02.793Z"
     }
   ]
 }
