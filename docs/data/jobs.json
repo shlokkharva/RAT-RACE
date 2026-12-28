@@ -8,14 +8,14 @@
       "Full-Stack",
       "Python"
     ],
-    "lastUpdated": "2026-12-28T11:03:36.497Z",
+    "lastUpdated": "2026-12-28T23:16:56.175Z",
     "totalJobs": 8,
     "newInLastRun": 0,
     "sourcesStatus": {
       "Vadodara Company Careers": {
         "enabled": true,
         "status": "ok",
-        "rawCount": 13
+        "rawCount": 14
       },
       "Google Jobs (JSearch)": {
         "enabled": false,
@@ -85,7 +85,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-27T09:58:46.148Z",
-      "lastVerifiedAt": "2026-12-28T11:03:36.508Z"
+      "lastVerifiedAt": "2026-12-28T23:16:56.189Z"
     },
     {
       "id": "fc8ca21ac5e741e2",
@@ -119,7 +119,7 @@
         "recommendToFriend": null
       },
       "lastSeenAt": "2026-12-19T14:57:00.946Z",
-      "lastVerifiedAt": "2026-12-28T11:03:36.534Z"
+      "lastVerifiedAt": "2026-12-28T23:16:56.222Z"
     },
     {
       "id": "255a07a515996072",
@@ -153,8 +153,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-28T11:03:36.497Z",
-      "lastVerifiedAt": "2026-12-28T11:03:36.801Z"
+      "lastSeenAt": "2026-12-28T23:16:56.175Z",
+      "lastVerifiedAt": "2026-12-28T23:16:56.499Z"
     },
     {
       "id": "1fbfe13b79035525",
@@ -188,8 +188,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-28T11:03:36.497Z",
-      "lastVerifiedAt": "2026-12-28T11:03:37.067Z"
+      "lastSeenAt": "2026-12-28T23:16:56.175Z",
+      "lastVerifiedAt": "2026-12-28T23:16:56.793Z"
     },
     {
       "id": "234616ebcc563687",
@@ -226,8 +226,43 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-28T11:03:36.497Z",
-      "lastVerifiedAt": "2026-12-28T11:03:37.250Z"
+      "lastSeenAt": "2026-12-28T23:16:56.175Z",
+      "lastVerifiedAt": "2026-12-28T23:16:57.006Z"
+    },
+    {
+      "id": "5eed40f6043f4a79",
+      "title": "UI/UX & Graphic Design Internship Programme",
+      "company": "Trevita Infotech",
+      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
+      "isVadodara": true,
+      "isRemote": false,
+      "workMode": "Vadodara",
+      "categories": [
+        "ui-ux"
+      ],
+      "jobType": "Internship",
+      "experience": "Internship (Fresher)",
+      "fresherScore": 90,
+      "salary": "",
+      "source": "Trevita Infotech Careers",
+      "applyUrl": "https://www.trevitainfotech.com/career",
+      "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
+      "postedDate": "2026-12-28",
+      "deadlineAt": null,
+      "discoveredAt": "2026-12-13T17:17:10.418Z",
+      "employerWebsite": "https://www.trevitainfotech.com/career",
+      "glassdoor": {
+        "verified": true,
+        "verifiedVia": "glassdoor",
+        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
+        "websiteUrl": "https://www.trevitainfotech.com/career",
+        "hasPhysicalAddress": true,
+        "rating": null,
+        "reviewCount": null,
+        "recommendToFriend": null
+      },
+      "lastSeenAt": "2026-12-28T23:16:56.175Z",
+      "lastVerifiedAt": "2026-12-28T23:16:57.079Z"
     },
     {
       "id": "663a400735febb56",
@@ -262,43 +297,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-28T11:03:36.497Z",
-      "lastVerifiedAt": "2026-12-28T11:03:37.335Z"
-    },
-    {
-      "id": "5eed40f6043f4a79",
-      "title": "UI/UX & Graphic Design Internship Programme",
-      "company": "Trevita Infotech",
-      "location": "Alkapuri, Vadodara (Emerald One, Jetalpur Rd)",
-      "isVadodara": true,
-      "isRemote": false,
-      "workMode": "Vadodara",
-      "categories": [
-        "ui-ux"
-      ],
-      "jobType": "Internship",
-      "experience": "Internship (Fresher)",
-      "fresherScore": 90,
-      "salary": "",
-      "source": "Trevita Infotech Careers",
-      "applyUrl": "https://www.trevitainfotech.com/career",
-      "snippet": "4-month UI/UX & Graphic Design Internship Programme at Trevita Infotech, Alkapuri, Vadodara.",
-      "postedDate": "2026-12-28",
-      "deadlineAt": null,
-      "discoveredAt": "2026-12-13T17:17:10.418Z",
-      "employerWebsite": "https://www.trevitainfotech.com/career",
-      "glassdoor": {
-        "verified": true,
-        "verifiedVia": "glassdoor",
-        "url": "https://www.glassdoor.co.in/Search/results.htm?keyword=Trevita%20Infotech",
-        "websiteUrl": "https://www.trevitainfotech.com/career",
-        "hasPhysicalAddress": true,
-        "rating": null,
-        "reviewCount": null,
-        "recommendToFriend": null
-      },
-      "lastSeenAt": "2026-12-28T11:03:36.497Z",
-      "lastVerifiedAt": "2026-12-28T11:03:37.620Z"
+      "lastSeenAt": "2026-12-28T23:16:56.175Z",
+      "lastVerifiedAt": "2026-12-28T23:16:57.212Z"
     },
     {
       "id": "cfb5057a488678b1",
@@ -334,8 +334,8 @@
         "reviewCount": null,
         "recommendToFriend": null
       },
-      "lastSeenAt": "2026-12-28T11:03:36.497Z",
-      "lastVerifiedAt": "2026-12-28T11:03:37.930Z"
+      "lastSeenAt": "2026-12-28T23:16:56.175Z",
+      "lastVerifiedAt": "2026-12-28T23:16:57.892Z"
     }
   ]
 }
